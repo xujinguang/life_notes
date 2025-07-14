@@ -1,0 +1,1813 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+<html>
+<head>
+<title>&#38446;&#19968;&#23792;&#21338;&#23458;</title>
+<style type="text/css">
+    li { list-style: none;  margin: 0; }
+    p { margin: 0; }
+    span.foldopened { color: white; font-size: xx-small;
+    border-width: 1; font-family: monospace; padding: 0em 0.25em 0em 0.25em; background: #e0e0e0;
+    VISIBILITY: visible;
+    cursor:pointer; }
+
+
+    span.foldclosed { color: #666666; font-size: xx-small;
+    border-width: 1; font-family: monospace; padding: 0em 0.25em 0em 0.25em; background: #e0e0e0;
+    VISIBILITY: hidden;
+    cursor:pointer; }
+
+    span.foldspecial { color: #666666; font-size: xx-small; border-style: none solid solid none;
+    border-color: #CCCCCC; border-width: 1; font-family: sans-serif; padding: 0em 0.1em 0em 0.1em; background: #e0e0e0;
+    cursor:pointer; }
+
+    span.l { color: red; font-weight: bold; }
+
+    a.mapnode:link {text-decoration: none; color: black; }
+    a.mapnode:visited {text-decoration: none; color: black; }
+    a.mapnode:active {text-decoration: none; color: black; }
+    a.mapnode:hover {text-decoration: none; color: black; background: #eeeee0; }
+
+</style>
+<!-- ^ Position is not set to relative / absolute here because of Mozilla -->
+</head>
+<body>
+
+<script type="text/javascript">
+   // Here we implement folding. It works fine with MSIE5.5, MSIE6.0 and
+   // Mozilla 0.9.6.
+
+   if (document.layers) {
+      //Netscape 4 specific code
+      pre = 'document.';
+      post = ''; }
+   if (document.getElementById) {
+      //Netscape 6 specific code
+      pre = 'document.getElementById("';
+      post = '").style'; }
+   if (document.all) {
+      //IE4+ specific code
+      pre = 'document.all.';
+      post = '.style'; }
+
+function layer_exists(layer) {
+   try {
+      eval(pre + layer + post);
+      return true; }
+   catch (error) {
+      return false; }}
+
+function show_layer(layer) {
+   eval(pre + layer + post).position = 'relative'; 
+   eval(pre + layer + post).visibility = 'visible'; }
+
+function hide_layer(layer) {
+   eval(pre + layer + post).visibility = 'hidden';
+   eval(pre + layer + post).position = 'absolute'; }
+
+function hide_folder(folder) {
+    hide_folding_layer(folder)
+    show_layer('show'+folder);
+
+    scrollBy(0,0); // This is a work around to make it work in Browsers (Explorer, Mozilla)
+}
+
+function show_folder(folder) {
+    // Precondition: all subfolders are folded
+
+    show_layer('hide'+folder);
+    hide_layer('show'+folder);
+    show_layer('fold'+folder);
+
+    scrollBy(0,0); // This is a work around to make it work in Browsers (Explorer, Mozilla)
+
+    var i;
+    for (i=1; layer_exists('fold'+folder+'_'+i); ++i) {
+       show_layer('show'+folder+'_'+i); }
+}
+function show_folder_completely(folder) {
+    // Precondition: all subfolders are folded
+
+    show_layer('hide'+folder);
+    hide_layer('show'+folder);
+    show_layer('fold'+folder);
+
+    scrollBy(0,0); // This is a work around to make it work in Browsers (Explorer, Mozilla)
+
+    var i;
+    for (i=1; layer_exists('fold'+folder+'_'+i); ++i) {
+       show_folder_completely(folder+'_'+i); }
+}
+
+
+
+function hide_folding_layer(folder) {
+   var i;
+   for (i=1; layer_exists('fold'+folder+'_'+i); ++i) {
+       hide_folding_layer(folder+'_'+i); }
+
+   hide_layer('hide'+folder);
+   hide_layer('show'+folder);
+   hide_layer('fold'+folder);
+
+   scrollBy(0,0); // This is a work around to make it work in Browsers (Explorer, Mozilla)
+}
+
+function fold_document() {
+   var i;
+   var folder = '1';
+   for (i=1; layer_exists('fold'+folder+'_'+i); ++i) {
+       hide_folder(folder+'_'+i); }
+}
+
+function unfold_document() {
+   var i;
+   var folder = '1';
+   for (i=1; layer_exists('fold'+folder+'_'+i); ++i) {
+       show_folder_completely(folder+'_'+i); }
+}
+
+</script>
+<SPAN class="foldspecial" onclick="fold_document()">All +</SPAN>
+<SPAN class="foldspecial" onclick="unfold_document()">All -</SPAN>
+<p>&#38446;&#19968;&#23792;&#21338;&#23458;
+<ul><li>&#21382;&#21490;
+<ul><li>&#32593;&#39029;&#21338;&#29289;&#39302;
+
+</li>
+<li>&#24847;&#22823;&#21033;&#29926;&#20381;&#26114;&#22823;&#22365;&#25945;&#35757;
+
+</li>
+<li>B52&#36720;&#28856;&#26426;&#22368;&#27585;&#24046;&#28857;&#24341;&#29190;&#26680;&#24377;
+<ul><li><a href="https://en.wikipedia.org/wiki/1961_Goldsboro_B-52_crash" target="_blank"><span class=l>~</span>&nbsp;https://en.wikipedia.org/wiki/1961_Goldsboro_B-52_crash
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#20013;&#22269;&#20170;&#22805;&#23545;&#27604;
+<ul><li><a href="https://petapixel.com/2016/04/09/reshot-old-photos-see-china-changed-100-years/" target="_blank"><span class=l>~</span>&nbsp;https://petapixel.com/2016/04/09/reshot-old-photos-see-china-changed-100-years/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#25925;&#23467;&#21338;&#29289;&#38498;&#34255;&#21697;
+<ul><li><a href="https://zm-digicol.dpm.org.cn/" target="_blank"><span class=l>~</span>&nbsp;https://zm-digicol.dpm.org.cn/
+</a>
+
+</li>
+
+</ul>
+</li>
+
+</ul>
+</li>
+<li>&#22825;&#25991;
+<ul><li>&#26408;&#26143;&#30456;&#20876;
+
+</li>
+<li>&#28779;&#26143;&#30452;&#21319;&#26426;
+
+</li>
+<li>&#22825;&#25991;&#19968;&#21495;&#33258;&#25293;
+
+</li>
+<li>&#23431;&#23449;&#27169;&#22411;10&#19975;&#39063;
+<ul><li><a href="https://stars.chromeexperiments.com/" target="_blank"><span class=l>~</span>&nbsp;https://stars.chromeexperiments.com/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#28023;&#25300;7000m&#19978;&#22825;&#31354;&#30340;&#39068;&#33394;
+
+</li>
+<li>&#38463;&#38647;&#35199;&#21338;&#26395;&#36828;&#38236;&#25286;&#38500;
+<ul><li><a href="https://www.sciencemag.org/news/2020/11/famed-arecibo-telescope-brink-collapse-will-be-dismantled" target="_blank"><span class=l>~</span>&nbsp;https://www.sciencemag.org/news/2020/11/famed-arecibo-telescope-brink-collapse-will-be-dismantled
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>640&#20809;&#24180;&#30340;&#19968;&#39063;&#34892;&#26143;&#19979;&#30340;&#38081;&#38632;
+
+</li>
+<li>10&#19975;&#20159;&#20687;&#32032;
+<ul><li><a href="https://viewer.legacysurvey.org/#IC%202800" target="_blank"><span class=l>~</span>&nbsp;https://viewer.legacysurvey.org/#IC%202800
+</a>
+
+</li>
+
+</ul>
+</li>
+
+</ul>
+</li>
+<li>&#23089;&#20048;
+<ul><li>&#20449;&#24687;&#25104;&#30270;
+
+</li>
+<li>&#35270;&#39057;
+<ul><li>&#28014;&#29983;&#19968;&#26085;
+
+</li>
+<li>&#28216;&#25103;
+<ul><li>&#20004;&#20010;&#20420;&#32599;&#26031;&#31243;&#24207;&#21592;&#24320;&#21457;&#20102;&#19968;&#27454;&#27809;&#26377;&#20219;&#20309;&#28216;&#25103;&#30446;&#30340;&#28216;&#25103;
+<ul><li>&#30446;&#30340;&#23601;&#26159;&#20256;&#36798;"&#21518;&#33487;&#32852;&#26102;&#20195;&#20420;&#32599;&#26031;&#26222;&#36890;&#20154;&#30340;&#24754;&#20260;&#29983;&#27963;&#12290;......&#27809;&#26377;&#20160;&#20040;&#22312;&#31561;&#20320;&#65292;&#27809;&#26377;&#26426;&#20250;&#31163;&#24320;&#65292;&#27809;&#26377;&#20882;&#38505;&#30340;&#21487;&#33021;&#65292;&#29983;&#27963;&#20013;&#27809;&#26377;&#20219;&#20309;&#20196;&#20154;&#24778;&#22855;&#30340;&#20107;&#20214;&#12290;"
+
+</li>
+
+</ul>
+</li>
+<li>&#21629;&#20196;&#34892;&#20420;&#32599;&#26031;&#26041;&#22359;
+<ul><li><a href="https://github.com/k-vernooy/tetris" target="_blank"><span class=l>~</span>&nbsp;https://github.com/k-vernooy/tetris
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#21508;&#31181;&#24320;&#28304;&#28216;&#25103;
+<ul><li><a href="https://github.com/leereilly/games" target="_blank"><span class=l>~</span>&nbsp;https://github.com/leereilly/games
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>AI NPC
+
+</li>
+
+</ul>
+</li>
+
+</ul>
+</li>
+
+</ul>
+</li>
+<li>&#20225;&#19994;
+<ul><li>&#20122;&#39532;&#36874;&#30340;&#24037;&#29260;&#19981;&#21516;&#21496;&#40836;&#19981;&#21516;&#39068;&#33394;
+
+</li>
+<li>lululemon&#25910;&#36141;&#26234;&#33021;&#38236;&#23376;
+
+</li>
+<li>&#22823;&#20844;&#21496;&#22312;&#24320;&#26364;&#32676;&#23707;&#36991;&#31246;
+
+</li>
+<li>&#27779;&#23572;&#27779;&#27979;&#35797;30m&#22368;&#33853;&#23433;&#20840;&#27979;&#35797;
+<ul><li><p><a href="https://www.media.volvocars.com/global/en-gb/media/pressreleases/274379/watch-how-volvo-cars-drops-new-cars-from-30-metres-to-help-rescue-services-save-lives" target="_blank"><span class=l>~</span>&nbsp;https://www.media.volvocars.com/global/en-gb/media/pressreleases/274379/watch-how-volvo-cars-drops-new-cars-from-30-metres-to-help-rescue-services-save-lives
+</a>
+</li>
+</ul>
+</li>
+<li>ARM&#33455;&#29255;&#22914;&#20309;&#35806;&#29983;&#30340;
+<ul><li><p><a href="https://arstechnica.com/features/2020/12/how-an-obscure-british-pc-maker-invented-arm-and-changed-the-world/" target="_blank"><span class=l>~</span>&nbsp;https://arstechnica.com/features/2020/12/how-an-obscure-british-pc-maker-invented-arm-and-changed-the-world/
+</a>
+</li>
+</ul>
+</li>
+<li>&#22914;&#20309;&#21019;&#19994;
+<ul><li><a href="https://startupclass.samaltman.com/" target="_blank"><span class=l>~</span>&nbsp;https://startupclass.samaltman.com/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#30334;&#24230;&#22320;&#22270;&#26893;&#20837;&#20102;&#24191;&#21578;
+<ul><li><a href="https://finance.sina.cn/7x24/2025-05-09/detail-inevxzxx9213651.d.html" target="_blank"><span class=l>~</span>&nbsp;https://finance.sina.cn/7x24/2025-05-09/detail-inevxzxx9213651.d.html
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#19968;&#23478;&#26080;&#20840;&#32844;&#21592;&#24037;&#30340;&#20225;&#19994;
+<ul><li><a href="https://sahillavingia.com/work" target="_blank"><span class=l>~</span>&nbsp;https://sahillavingia.com/work
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#21019;&#19994;&#22823;&#20840;
+<ul><li><a href="https://cy.urongda.com/" target="_blank"><span class=l>~</span>&nbsp;https://cy.urongda.com/
+</a>
+
+</li>
+
+</ul>
+</li>
+
+</ul>
+</li>
+<li>&#31185;&#25216;
+<ul><li>&#26681;&#25454;&#24320;&#28304;&#22320;&#22270;3D&#24314;&#27169;&#19968;&#20010;&#30495;&#23454;&#30340;&#34394;&#25311;&#22478;&#24066;
+
+</li>
+<li>AI
+<ul><li>AI&#36824;&#21407;&#30343;&#24093;&#38613;&#22609;&#12289;&#30011;&#20687;
+
+</li>
+<li>&#21355;&#26143;&#25293;&#25668;&#65292;AI&#35782;&#21035;&#20225;&#40517;&#26646;&#24687;&#22320;
+
+</li>
+<li>&#31070;&#32463;&#32593;&#32476;&#33258;&#24049;&#29609;&#36229;&#32423;&#39532;&#37324;&#22885;
+
+</li>
+<li>&#25644;&#36135;&#26426;&#22120;&#20154;
+
+</li>
+<li>&#23547;&#25214;&#23041;&#21033;
+
+</li>
+<li>&#26080;&#20154;&#20986;&#31199;&#36710;
+
+</li>
+
+</ul>
+</li>
+<li>&#24494;&#36719;&#30340;&#28023;&#24213;&#26426;&#25151;
+
+</li>
+<li>&#26681;&#25454;DNA&#30011;&#20687;&#65292;&#21407;&#29702;&#26159;&#25214;&#30456;&#20284;DNA&#30340;&#23478;&#23646;&#26469;&#36824;&#21407;
+
+</li>
+<li>&#36828;&#31243;&#25805;&#20316;&#21449;&#36710;
+
+</li>
+<li>&#19990;&#30028;&#28023;&#24213;&#30005;&#32518;
+<ul><li><a href="https://www.submarinecablemap.com/" target="_blank"><span class=l>~</span>&nbsp;https://www.submarinecablemap.com/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#25163;&#26426;&#28909;&#28857;&#27604;wifi&#30701;&#21407;&#22240;
+<ul><li><p><a href="https://superuser.com/questions/1595771/why-is-the-range-of-a-mobile-wi-fi-hotspot-shorter-than-that-of-a-router" target="_blank"><span class=l>~</span>&nbsp;https://superuser.com/questions/1595771/why-is-the-range-of-a-mobile-wi-fi-hotspot-shorter-than-that-of-a-router
+</a>
+</li>
+</ul>
+</li>
+<li>5G&#26680;&#24515;&#25216;&#26415;&#30340;&#25925;&#20107;
+<ul><li><a href="https://www.wired.com/story/huawei-5g-polar-codes-data-breakthrough/" target="_blank"><span class=l>~</span>&nbsp;https://www.wired.com/story/huawei-5g-polar-codes-data-breakthrough/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#24223;&#24323;&#30340;&#23186;&#20307;&#21338;&#29289;&#39302;
+<ul><li><a href="https://obsoletemedia.org/identify/" target="_blank"><span class=l>~</span>&nbsp;https://obsoletemedia.org/identify/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#20013;&#38081;&#39640;&#38081;&#36816;&#36135;
+
+</li>
+<li>&#21355;&#26143;&#22270;&#35782;&#21035;&#22823;&#35937;
+
+</li>
+<li>&#20013;&#22269;5G&#39057;&#29575;&#20998;&#37197;
+
+</li>
+<li>echo/google&#30524;&#38236;
+
+</li>
+<li>Google meet&#25903;&#25345;&#23454;&#26102;&#35821;&#38899;&#32763;&#35793;
+
+</li>
+<li>&#22836;&#21457;&#30005;&#26497;
+<ul><li><a href="https://newatlas.com/medical-devices/3d-printed-hairlike-eeg-electrode/" target="_blank"><span class=l>~</span>&nbsp;https://newatlas.com/medical-devices/3d-printed-hairlike-eeg-electrode/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#23433;&#21331;&#25163;&#26426;&#24403;&#26700;&#38754;&#31995;&#32479;
+<ul><li><a href="https://www.androidauthority.com/android-desktop-mode-leak-3550321/" target="_blank"><span class=l>~</span>&nbsp;https://www.androidauthority.com/android-desktop-mode-leak-3550321/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#27874;&#28010;&#21457;&#30005;
+
+</li>
+
+</ul>
+</li>
+<li>&#21457;&#26126;
+<ul><li>&#38477;&#22122;&#31383;&#25143;
+<ul><li>&#21644;&#25105;&#24471;&#24819;&#27861;&#19968;&#26679;&#65292;&#27169;&#25311;&#38477;&#22122;&#32819;&#26426;
+
+</li>
+
+</ul>
+</li>
+<li>&#26080;&#27861;&#20999;&#21106;&#30340;&#26448;&#26009;
+
+</li>
+<li>&#26080;&#38656;&#35302;&#25720;&#30340;&#35302;&#25720;&#23631;
+
+</li>
+<li>3D&#19981;&#21487;&#24605;&#35758;&#30340;&#29289;&#20307;&#65292;&#22312;&#38236;&#23376;&#37324;&#38754;&#21576;&#29616;&#21478;&#19968;&#20010;&#24418;&#29366;
+<ul><li><a href="https://github.com/Matsemann/impossible-objects" target="_blank"><span class=l>~</span>&nbsp;https://github.com/Matsemann/impossible-objects
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#23567;&#31859;&#31354;&#27668;&#20928;&#21270;&#22120;&#21644;&#20027;&#26426;&#25972;&#21512;
+
+</li>
+<li>&#26234;&#33021;&#23615;&#24067;
+
+</li>
+<li>&#27668;&#21619;&#25253;&#35686;&#22120;
+
+</li>
+<li>&#36879;&#26126;&#26408;&#26448;&#65292;&#21487;&#20197;&#26367;&#20195;&#29627;&#29827;&#65292;&#36824;&#27604;&#29627;&#29827;&#26356;&#22362;&#30828;&#65292;&#26356;&#38548;&#28909;&#65292;&#21487;&#20197;&#38459;&#25377;&#32043;&#22806;&#32447;
+
+</li>
+<li>&#31508;&#35760;&#26412;&#20809;&#39537;&#25442;&#25104;&#26641;&#33683;&#27966;
+
+</li>
+<li>&#36879;&#26126;&#26174;&#31034;&#22120;
+
+</li>
+<li>&#32418;&#30742;&#30005;&#27744;
+
+</li>
+<li>&#36879;&#26126;&#21397;&#25152;
+
+</li>
+<li>&#31354;&#27668;&#21387;&#32553;&#20648;&#33021;&#31449;
+
+</li>
+<li>&#31354;&#35843;&#30340;&#26367;&#20195;&#21457;&#26126;&#65306;&#20919;&#31649;
+
+</li>
+<li>&#20154;&#24037;&#20809;&#21512;&#20316;&#29992;
+
+</li>
+<li>&#30005;&#23376;&#39118;&#39134;&#26426;
+
+</li>
+<li>&#32440;&#24352;&#38190;&#30424;
+
+</li>
+<li>&#23460;&#20869;&#26080;&#20154;&#26426;
+
+</li>
+<li>&#25918;&#22312;&#30002;&#22771;&#34411;&#19978;&#30340;&#24494;&#22411;&#25668;&#20687;&#26426;
+
+</li>
+<li>&#30005;&#21160;&#39134;&#34892;&#32764;&#35013;
+
+</li>
+<li>&#19968;&#20010;&#29790;&#20856;&#24037;&#31243;&#24072;&#21457;&#26126;&#20102;&#19968;&#31181;&#33258;&#21160;&#21890;&#39135;&#22120;&#65292;&#21482;&#35201;&#21916;&#40522;&#23558;&#29942;&#30422;&#20043;&#31867;&#30340;&#22403;&#22334;&#20002;&#22312;&#37324;&#38754;&#23601;&#33021;&#24471;&#21040;&#39135;&#29289;&#12290;
+
+</li>
+<li>3D&#25171;&#21360;&#25151;&#23627;
+
+</li>
+<li>&#27888;&#29791;&#26538;
+<ul><li><a href="https://99percentinvisible.org/episode/tom-swift-electric-rifle/" target="_blank"><span class=l>~</span>&nbsp;https://99percentinvisible.org/episode/tom-swift-electric-rifle/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#32769;&#20154;&#26234;&#33021;&#27700;&#34920;
+
+</li>
+<li>&#31354;&#24515;&#20809;&#32420;
+
+</li>
+<li>&#30005;&#23376;&#22675;&#30865;
+
+</li>
+<li>&#22402;&#30452;&#36710;&#20301;
+
+</li>
+<li>&#38477;&#22122;&#22836;&#26517;
+
+</li>
+<li>&#24847;&#24565;&#20551;&#32930;
+
+</li>
+<li>&#36155;&#36125;&#27700;&#36136;&#26816;&#27979;
+
+</li>
+<li><span id="show1_1" class="foldclosed" onClick="show_folder('1_1')" style="POSITION: absolute">+</span> <span id="hide1_1" class="foldopened" onClick="hide_folder('1_1')">-</span>
+&#21033;&#29992;ai&#35774;&#35745;&#20135;&#21697;&#65292;&#28982;&#21518;&#29616;&#23454;&#21046;&#20316;&#20986;&#26469;
+<ul id="fold1_1" style="POSITION: relative; VISIBILITY: visible;"><li>&#26159;&#19981;&#26159;&#20855;&#26377;&#21019;&#19994;&#21069;&#26223;
+
+</li>
+
+</ul>
+</li>
+<li><span style="font-family: SansSerif, sans-serif; font-weight: bold; ">&#21487;&#38477;&#35299;PCB</span>
+<ul><li><a href="https://blog.arduino.cc/2025/04/22/arduino-is-at-work-to-make-bio-based-pcbs/" target="_blank"><span class=l>~</span>&nbsp;https://blog.arduino.cc/2025/04/22/arduino-is-at-work-to-make-bio-based-pcbs/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#20869;&#33945;&#21476;&#29028;&#30719;&#26080;&#20154;&#21345;&#36710;
+
+</li>
+<li>&#20912;&#22359;&#26426;&#22120;&#20154;
+
+</li>
+<li>&#31354;&#27668;&#20919;&#20957;&#26426;
+
+</li>
+<li>&#21487;&#35270;&#21270;&#38035;&#40060;
+
+</li>
+<li>&#26032;&#30340;&#34013;&#33394;&#26579;&#26009;
+<ul><li><p><a href="https://www.smithsonianmag.com/smart-news/first-blue-pigment-discovered-200-years-finally-sale-180976769/" target="_blank"><span class=l>~</span>&nbsp;https://www.smithsonianmag.com/smart-news/first-blue-pigment-discovered-200-years-finally-sale-180976769/
+</a>
+</li>
+</ul>
+</li>
+<li>&#26426;&#22120;&#40060;
+
+</li>
+<li>&#25163;&#26426;&#40614;&#20811;&#39118;&#30417;&#25511;&#35821;&#38899;&#21028;&#26029;&#24773;&#32490;&#25773;&#25918;&#38899;&#20048;
+
+</li>
+<li>&#27169;&#25311;&#22120;&#39550;&#26657;
+
+</li>
+<li>&#33258;&#21160;&#35843;&#33410;&#32974;&#21387;&#30340;&#33258;&#34892;&#36710;
+
+</li>
+<li>&#26368;&#23567;&#30340;&#28608;&#20809;&#38647;&#36798;
+
+</li>
+
+</ul>
+</li>
+<li>&#24037;&#20855;
+<ul><li><a href="https://datavizcatalogue.com/ZH/" target="_blank"><span class=l>~</span>&nbsp;&#25968;&#25454;&#21487;&#35270;&#21270;&#30446;&#24405;
+</a>
+<ul><li><a href="https://datavizcatalogue.com/ZH/" target="_blank"><span class=l>~</span>&nbsp;https://datavizcatalogue.com/ZH/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#20219;&#24847;&#22270;&#29255;&#29983;&#25104;QR
+<ul><li><a href="https://www.qrpicture.com/" target="_blank"><span class=l>~</span>&nbsp;https://www.qrpicture.com/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#23631;&#24149;&#20998;&#20139;&#24037;&#20855;
+<ul><li><a href="https://ba.net/screen-share-party/#924085039869922" target="_blank"><span class=l>~</span>&nbsp;https://ba.net/screen-share-party/#924085039869922
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#21487;&#20132;&#20114;web &#22320;&#29699;
+<ul><li><a href="https://stripe.com/blog/globe" target="_blank"><span class=l>~</span>&nbsp;https://stripe.com/blog/globe
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>Vimium
+<ul><li>&#38190;&#30424;&#25805;&#20316;&#27983;&#35272;&#22120;
+
+</li>
+
+</ul>
+</li>
+<li> &#25163;&#20889;&#33521;&#25991;&#23383;&#20307;
+<ul><li><a href="https://www.calligrapher.ai/" target="_blank"><span class=l>~</span>&nbsp;https://www.calligrapher.ai/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#24494;&#20449;&#20844;&#20247;&#21495;markdwon&#24037;&#20855;
+<ul><li><a href="https://github.com/doocs/md" target="_blank"><span class=l>~</span>&nbsp;https://github.com/doocs/md
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#22320;&#29699;&#25171;&#27934;&#24037;&#20855;
+<ul><li><a href="https://www.antipodesmap.com/" target="_blank"><span class=l>~</span>&nbsp;https://www.antipodesmap.com/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#39532;&#36187;&#20811;&#36824;&#21407;&#24037;&#20855;
+<ul><li><a href="https://github.com/beurtschipper/Depix" target="_blank"><span class=l>~</span>&nbsp;https://github.com/beurtschipper/Depix
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>ICO&#22270;&#38598;
+<ul><li><a href="https://myicon.io/" target="_blank"><span class=l>~</span>&nbsp;https://myicon.io/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#25209;&#37327;&#36716;&#25442;&#25991;&#20214;
+<ul><li><a href="https://nextbconvert.com/" target="_blank"><span class=l>~</span>&nbsp;https://nextbconvert.com/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#19975;&#29289;&#21338;&#29289;&#39302;
+<ul><li><a href="https://mayeclair.itch.io/museum-of-all-things" target="_blank"><span class=l>~</span>&nbsp;https://mayeclair.itch.io/museum-of-all-things
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>yaml&#20889;&#31616;&#21382;latex&#29983;&#25104;pdf
+<ul><li><a href="https://github.com/yamlresume/yamlresume" target="_blank"><span class=l>~</span>&nbsp;https://github.com/yamlresume/yamlresume
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>ssh&#35777;&#20070;&#30340;&#31649;&#29702;
+<ul><li><a href="https://github.com/allinssl/allinssl" target="_blank"><span class=l>~</span>&nbsp;https://github.com/allinssl/allinssl
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#32593;&#32476;&#29228;&#34411;&#25511;&#21046;&#21488;
+<ul><li><a href="https://github.com/jaypyles/Scraperr" target="_blank"><span class=l>~</span>&nbsp;https://github.com/jaypyles/Scraperr
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#35895;&#27468;&#30340; AI &#31508;&#35760;&#24212;&#29992;&nbsp;NotebookLM
+<ul><li>&#32769;&#24072;&#30340;&#26367;&#20195;&#20135;&#21697;
+
+</li>
+
+</ul>
+</li>
+<li>defuddle&#25552;&#21462;html&#25991;&#26412;
+<ul><li><a href="https://github.com/kepano/defuddle" target="_blank"><span class=l>~</span>&nbsp;https://github.com/kepano/defuddle
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>f2&#25209;&#37327;&#25913;&#21517;&#24037;&#20855;
+
+</li>
+<li>smart mermaid&#25991;&#26412;&#36716;&#22270;
+<ul><li><a href="https://github.com/liujuntao123/smart-mermaid" target="_blank"><span class=l>~</span>&nbsp;https://github.com/liujuntao123/smart-mermaid
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>mac book&#30913;&#30424;&#22238;&#25910;
+<ul><li><a href="https://pawelurbanek.com/macos-free-disk-space" target="_blank"><span class=l>~</span>&nbsp;https://pawelurbanek.com/macos-free-disk-space
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>andala&#32472;&#21046;&#23436;&#20840;&#23545;&#31216;&#30011;&#26495;
+<ul><li><a href="https://www.aliciaunderhill.xyz/Andala/" target="_blank"><span class=l>~</span>&nbsp;https://www.aliciaunderhill.xyz/Andala/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#36755;&#20837;&#25991;&#23383;&#29983;&#25104;&#22836;&#20687;
+<ul><li><a href="https://multiavatar.com/" target="_blank"><span class=l>~</span>&nbsp;https://multiavatar.com/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#32908;&#32905;wiki
+<ul><li><a href="https://musclewiki.com/" target="_blank"><span class=l>~</span>&nbsp;https://musclewiki.com/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#33655;&#20848;&#22269;&#23478;&#21338;&#29289;&#39302;
+<ul><li><a href="https://www.rijksmuseum.nl/en/rijksstudio" target="_blank"><span class=l>~</span>&nbsp;https://www.rijksmuseum.nl/en/rijksstudio
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#21046;&#20316;&#25991;&#23383;logo
+<ul><li><a href="https://www.dinosaas.com/articles/design-a-simple-text-logo-with-google-fonts-and-figma" target="_blank"><span class=l>~</span>&nbsp;https://www.dinosaas.com/articles/design-a-simple-text-logo-with-google-fonts-and-figma
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#20351;&#29992;markdown&#35821;&#27861;&#30340;&#25490;&#29256;&#31995;&#32479;
+<ul><li><a href="https://github.com/iamgio/quarkdown" target="_blank"><span class=l>~</span>&nbsp;https://github.com/iamgio/quarkdown
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#26465;&#24418;&#30721;&#29983;&#25104;&#22120;
+<ul><li><a href="https://barcode-maker.com/zh" target="_blank"><span class=l>~</span>&nbsp;https://barcode-maker.com/zh
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>ppt&#25163;&#26426;&#36965;&#25511;&#22120;
+<ul><li><a href="https://github.com/Rico00121/decktap" target="_blank"><span class=l>~</span>&nbsp;https://github.com/Rico00121/decktap
+</a>
+
+</li>
+
+</ul>
+</li>
+
+</ul>
+</li>
+<li>&#33258;&#28982;
+<ul><li>&#39532;&#36798;&#21152;&#26031;&#21152;&#23707;&#21457;&#29616;&#20102;&#19968;&#31181;&#28040;&#22833;&#20102;106&#24180;&#30340;&#21464;&#33394;&#40857;
+
+</li>
+<li>&#21152;&#25343;&#22823;&#23545;&#29066;&#33080;&#35782;&#21035;&#30740;&#31350;
+
+</li>
+<li>25&#21495;&#23431;&#23449;&#23454;&#39564;&#65292;&#28781;&#20129;&#20110;&#29702;&#24819;&#19990;&#30028;
+
+</li>
+<li>&#19990;&#30028;&#26368;&#22823;&#30340;&#33136;&#26524;&#26641;
+<ul><li><a href="https://en.wikipedia.org/wiki/Cashew_of_Pirangi" target="_blank"><span class=l>~</span>&nbsp;https://en.wikipedia.org/wiki/Cashew_of_Pirangi
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#36890;&#36807;&#36125;&#22771;&#21270;&#30707;7000&#19975;&#21069;&#65292;&#27599;&#24180;&#26377;372&#22825;&#65292;&#27599;&#22825;&#30340;&#38271;&#24230;&#26159;23.5&#20010;&#23567;&#26102;
+<ul><li><a href="https://nuadox.com/post/612163662441054208/earth-turned-faster-70m-years-ago" target="_blank"><span class=l>~</span>&nbsp;https://nuadox.com/post/612163662441054208/earth-turned-faster-70m-years-ago
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#21355;&#26143;&#26816;&#27979;&#22823;&#35937;
+<ul><li><a href="https://www.earthlymission.com/dinosaur-mummy-science-discovery-nodosaur-intact-canada/" target="_blank"><span class=l>~</span>&nbsp;https://www.earthlymission.com/dinosaur-mummy-science-discovery-nodosaur-intact-canada/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#38271;&#27611;&#29312;&#29275;
+<ul><li><p><a href="https://siberiantimes.com/other/others/news/a-well-preserved-woolly-rhino-with-its-last-meal-still-intact-found-in-the-extreme-north-of-yakutia/" target="_blank"><span class=l>~</span>&nbsp;https://siberiantimes.com/other/others/news/a-well-preserved-woolly-rhino-with-its-last-meal-still-intact-found-in-the-extreme-north-of-yakutia/
+</a>
+</li>
+</ul>
+</li>
+<li>&#20912;&#20026;&#20309;&#20307;&#31215;&#22823;
+<ul><li><a href="https://nautil.us/five-things-we-still-dont-know-about-water-3383/" target="_blank"><span class=l>~</span>&nbsp;https://nautil.us/five-things-we-still-dont-know-about-water-3383/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#19990;&#30028;&#26368;&#23567;&#30340;&#29228;&#34892;&#21160;&#29289;
+<ul><li><a href="https://www.bbc.com/news/world-africa-55945948" target="_blank"><span class=l>~</span>&nbsp;https://www.bbc.com/news/world-africa-55945948
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#20154;&#24037;&#40479;&#21913;
+
+</li>
+
+</ul>
+</li>
+<li>&#21307;&#23398;
+<ul><li>&#33041;&#26426;&#25509;&#21475;
+
+</li>
+<li>&#26080;&#34880;&#22411;&#34880;&#28082;
+
+</li>
+
+</ul>
+</li>
+<li>&#29454;&#22855;
+<ul><li>redit&#19978;&#19978;&#20256;&#21508;&#31181;&#38146;&#30005;&#27744;&#40723;&#21253;
+
+</li>
+<li>&#31383;&#25143;&#20132;&#25442;&#65306;&#19978;&#20256;&#19968;&#27573;&#31383;&#25143;&#30340;&#35270;&#39057;
+
+</li>
+<li>&#32654;&#22269;&#38450;&#29190;&#22320;&#19979;&#20844;&#23507;
+
+</li>
+<li>&#32593;&#32476;&#23454;&#26102;&#25668;&#20687;&#22836;&#30446;&#24405;
+
+</li>
+<li>&#26377;&#36259;&#32593;&#31449;
+<ul><li><a href="https://fuun.fun/" target="_blank"><span class=l>~</span>&nbsp;https://fuun.fun/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#19978;&#19979;&#29677;&#19979;&#38632;&#20445;&#38505;
+<ul><li>&#22899;&#23376;&#38752;&#39134;&#26426;&#24310;&#35823;&#38505;&#33719;&#21033;300w&#65292;&#36825;&#21644;&#32844;&#19994;&#25171;&#20551;&#19968;&#26679;
+
+</li>
+
+</ul>
+</li>
+<li>&#20420;&#32599;&#26031;&#20805;&#27668;&#37096;&#38431;&#65292;&#20351;&#29992;&#20805;&#27668;&#27169;&#22411;&#24212;&#23545;&#21355;&#26143;&#30417;&#25511;
+
+</li>
+<li>&#25171;&#25438;200&#31859;&#38271;&#30340;&#27773;&#36710;&#28378;&#35013;&#33337;
+
+</li>
+<li>&#20234;&#26391;&#26680;&#29289;&#29702;&#23398;&#23478;&#36973;&#26263;&#26432;&#26080;&#20154;&#36965;&#25511;
+
+</li>
+<li>360 VR&#26053;&#28216;
+
+</li>
+<li>&#29790;&#22763;&#30340;&#20891;&#20107;&#25513;&#20307;
+<ul><li><a href="https://www.amusingplanet.com/2015/07/the-camouflaged-military-bunkers-of.html" target="_blank"><span class=l>~</span>&nbsp;https://www.amusingplanet.com/2015/07/the-camouflaged-military-bunkers-of.html
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#19990;&#30028;&#26411;&#26085;&#26102;&#38047;
+<ul><li><a href="https://en.wikipedia.org/wiki/Doomsday_Clock" target="_blank"><span class=l>~</span>&nbsp;https://en.wikipedia.org/wiki/Doomsday_Clock
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#19990;&#30028;&#19978;100&#24231;&#25705;&#22825;&#22823;&#27004;44&#24231;&#22312;&#20013;&#22269;
+
+</li>
+<li>&#19968;&#26522;&#32418;&#33394;&#26354;&#21035;&#38024;&#25442;&#19968;&#26635;&#25151;&#23376;
+<ul><li><a href="https://zh.wikipedia.org/wiki/%E4%B8%80%E6%A0%B9%E7%B4%85%E8%89%B2%E8%BF%B4%E7%B4%8B%E9%87%9D" target="_blank"><span class=l>~</span>&nbsp;https://zh.wikipedia.org/wiki/%E4%B8%80%E6%A0%B9%E7%B4%85%E8%89%B2%E8%BF%B4%E7%B4%8B%E9%87%9D
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#20013;&#22269;&#21313;&#22823;&#19985;&#38475;&#24314;&#31569;
+<ul><li><a href="https://vct.news/news/7e1e562f-1269-40a2-a85a-912a190956da" target="_blank"><span class=l>~</span>&nbsp;https://vct.news/news/7e1e562f-1269-40a2-a85a-912a190956da
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#24052;&#22522;&#26031;&#22374;&#30340;&#21345;&#36710;&#35013;&#39280;
+<ul><li><a href="https://mymodernmet.com/pakistan-truck-art/" target="_blank"><span class=l>~</span>&nbsp;https://mymodernmet.com/pakistan-truck-art/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#19968;&#24180;&#27963;&#21160;&#30340;&#26102;&#38388;&#20998;&#24067;
+<ul><li><a href="https://samplesize.one/blog/posts/my_year_in_data/" target="_blank"><span class=l>~</span>&nbsp;https://samplesize.one/blog/posts/my_year_in_data/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#26368;&#32321;&#24537;&#30340;&#22269;&#38469;&#33322;&#32447;
+<ul><li><a href="https://www.oag.com/busiest-routes-right-now" target="_blank"><span class=l>~</span>&nbsp;https://www.oag.com/busiest-routes-right-now
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#20013;&#22269;&#26377;10w+&#22823;&#22365;
+<ul><li><a href="https://mp.weixin.qq.com/s/cLiEv282p1PXQ93u_NW39w" target="_blank"><span class=l>~</span>&nbsp;https://mp.weixin.qq.com/s/cLiEv282p1PXQ93u_NW39w
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#34013;&#33394;&#38378;&#30005;
+<ul><li><a href="https://www.sciencenews.org/article/space-station-detectors-found-source-weird-blue-jet-lightning" target="_blank"><span class=l>~</span>&nbsp;https://www.sciencenews.org/article/space-station-detectors-found-source-weird-blue-jet-lightning
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#20016;&#23425;&#33988;&#30005;&#27744;
+<ul><li><a href="https://finance.sina.com.cn/roll/2021-01-31/doc-ikftssap2004855.shtml" target="_blank"><span class=l>~</span>&nbsp;https://finance.sina.com.cn/roll/2021-01-31/doc-ikftssap2004855.shtml
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#22269;&#20869;&#24433;&#21709;&#22240;&#23376;&#26368;&#24378;&#30340;&#26399;&#21002;
+<ul><li><a href="https://mp.weixin.qq.com/s/7fGwSKfFmbWMqyfBaqjnVg" target="_blank"><span class=l>~</span>&nbsp;https://mp.weixin.qq.com/s/7fGwSKfFmbWMqyfBaqjnVg
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#20154;&#22312;&#19981;&#21516;&#24773;&#32490;&#29366;&#24577;&#19979;&#65292;&#21453;&#23556;&#30340;&#26080;&#32447;&#30005;&#30005;&#27874;&#24418;&#24577;&#26159;&#19981;&#19968;&#26679;&#30340;
+
+</li>
+
+</ul>
+</li>
+<li>&#35328;&#35770;
+<ul><li>&#19981;&#31649;&#20160;&#20040;&#20107;&#24773;&#65292;&#25105;&#37117;&#20250;&#20973;&#30452;&#35273;&#24471;&#21040;&#19968;&#20010;&#32467;&#35770;&#65292;&#36825;&#23601;&#26159;"&#24378;&#35266;&#28857;"&#65307;&#21482;&#35201;&#26377;&#20219;&#20309;&#19982;&#32467;&#35770;&#30456;&#24726;&#30340;&#20449;&#24687;&#65292;&#25105;&#23601;&#20250;&#20462;&#27491;&#33258;&#24049;&#30340;&#35266;&#28857;&#65292;&#36825;&#23601;&#26159;"&#24369;&#31435;&#22330;"
+
+</li>
+<li>&#34920;&#36798;&#23601;&#26159;&#21387;&#32553;
+<ul><li>&#21046;&#20316;&#19968;&#21152;&#20177;&#31958;&#27974;&#38656;&#35201;50&#21152;&#20177;&#30340;&#26524;&#27713;&#65292;&#34920;&#36798;&#20063;&#26159;&#36825;&#26679;&#65292;&#20320;&#35201;&#25226;&#24819;&#27861;&#20197;&#21387;&#32553;&#21518;&#30340;&#24418;&#24335;&#23637;&#31034;&#20986;&#26469;&#12290;
+
+</li>
+
+</ul>
+</li>
+<li>&#20160;&#20040;&#26159;&#8220;&#20869;&#21367;&#8221;
+
+</li>
+<li>&#20320;&#20250;&#22312;20&#20010;&#26041;&#21521;&#19978;&#36208;&#19968;&#27493;&#36824;&#26159;&#22312;&#19968;&#20010;&#26041;&#21521;&#36208;20&#27493;&#65311;
+
+</li>
+<li>4G &#19978;&#32593;&#30340;&#20108;&#27687;&#21270;&#30899;&#25490;&#25918;&#27604;&nbsp;WIFI &#19978;&#32593;&#39640;4&#65374;7&#20493;&#12290;
+
+</li>
+<li>&#25552;&#39640;&#27979;&#35797;&#35206;&#30422;&#29575;&#30340;&#26368;&#22909;&#26041;&#27861;&#65292;&#26159;&#35782;&#21035;&#24182;&#21024;&#38500;&#19981;&#24517;&#35201;&#30340;&#20195;&#30721;&#12290;
+
+</li>
+<li>&#19968;&#33324;&#32780;&#35328;&#65292;&#23574;&#31471;&#25216;&#26415;&#24456;&#24555;&#23601;&#20250;&#34987;&#26367;&#20195;&#65292;&#22240;&#27492;&#29983;&#21629;&#21608;&#26399;&#24456;&#30701;&#12290;&#30456;&#21453;&#22320;&#65292;&#33853;&#21518;&#20294;&#38750;&#24120;&#20415;&#23452;&#30340;&#25216;&#26415;&#20250;&#38271;&#26399;&#23384;&#22312;&#65292;&#29978;&#33267;&#21487;&#33021;&#25345;&#32493;&#25968;&#21313;&#24180;&#12290;
+
+</li>
+<li>DNS &#24050;&#32463;&#21040;&#20102;&#22914;&#27492;&#22797;&#26434;&#30340;&#22320;&#27493;&#65292;&#20197;&#33267;&#20110;&#27809;&#20154;&#33021;&#23436;&#20840;&#25484;&#25569;&#19968;&#20999;&#12290;&#36825;&#23558;&#23548;&#33268;&#19981;&#21487;&#33021;&#32534;&#20889;&#20219;&#20309;&#26032;&#30340;&nbsp;DNS &#23454;&#29616;&#12290;
+
+</li>
+<li>&#19981;&#31649;&#20320;&#22810;&#20040;&#32874;&#26126;&#25110;&#22810;&#20040;&#26377;&#32463;&#39564;&#65292;&#20320;&#30340;&#22823;&#22810;&#25968;&#24819;&#27861;&#26681;&#26412;&#34892;&#19981;&#36890;&#12290;&#25104;&#21151;&#30340;&#24819;&#27861;&#38656;&#35201;&#33457;&#36153;&#26102;&#38388;&#21644;&#36763;&#21220;&#30340;&#24037;&#20316;&#65292;&#25165;&#33021;&#25104;&#20026;&#34987;&#24066;&#22330;&#24191;&#27867;&#37319;&#29992;&#30340;&#30495;&#23454;&#20135;&#21697;&#12290;
+
+</li>
+<li>&#20248;&#31168;&#30340;&#20154;&#35752;&#35770;&#24605;&#24819;&#65292;&#26222;&#36890;&#30340;&#20154;&#35752;&#35770;&#20107;&#20214;&#65292;&#29421;&#38552;&#30340;&#20154;&#35752;&#35770;&#20154;&#12290;
+
+</li>
+<li>&#38405;&#35835;&#21508;&#31181;&#36164;&#26009;&#12289;&#20070;&#31821;&#12289;&#25991;&#31456;&#65292;&#21482;&#26159;&#35753;&#20320;&#25026;&#24471;&#26356;&#22810;&#65292;&#24182;&#19981;&#20250;&#35753;&#20320;&#25552;&#39640;&#25216;&#33021;&#12290;
+
+</li>
+<li>&#25797;&#38271;&#32534;&#31243;&#27604;&#36187;&#65292;&#24120;&#24120;&#36319;&#27491;&#24335;&#30340;&#24037;&#20316;&#34920;&#29616;&#36127;&#30456;&#20851;&#12290;&#22240;&#20026;&#32534;&#31243;&#31454;&#36187;&#30340;&#33719;&#32988;&#32773;&#20064;&#24815;&#20110;&#24555;&#36895;&#22320;&#25552;&#20986;&#35299;&#20915;&#26041;&#26696;&#65292;&#20294;&#26159;&#22312;&#24037;&#20316;&#20013;&#65292;&#20320;&#38656;&#35201;&#21453;&#24605;&#38382;&#39064;&#65292;&#24182;&#19988;&#24930;&#24930;&#22320;&#36827;&#23637;&#65292;&#30830;&#20445;&#19968;&#20999;&#27491;&#30830;&#65292;&#25165;&#20250;&#34920;&#29616;&#26356;&#22909;&#12290;
+
+</li>
+<li>&#33529;&#26524;M&#33455;&#29255;&#23558;&#23548;&#33268;&#26497;&#31471;&#22404;&#26029;&#65292;&#29616;&#22312;&#30340;app&#23601;&#22914;&#27492;
+
+</li>
+<li>&#25925;&#20107;&#30340;&#24418;&#29366;
+<ul><li><a href="https://avoidboringpeople.substack.com/p/a-story-is-a-lie-and-a-story-is-true" target="_blank"><span class=l>~</span>&nbsp;https://avoidboringpeople.substack.com/p/a-story-is-a-lie-and-a-story-is-true
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#21152;&#23572;&#23450;&#24459;&#32463;&#24120;&#34987;&#24341;&#29992;&#65306;"&#19968;&#20010;&#26377;&#25928;&#30340;&#22797;&#26434;&#31995;&#32479;&#65292;&#24635;&#26159;&#20174;&#19968;&#20010;&#26377;&#25928;&#30340;&#31616;&#21333;&#31995;&#32479;&#36827;&#21270;&#32780;&#26469;&#12290;"&#20294;&#26159;&#65292;&#23427;&#30340;&#25512;&#35770;&#24456;&#23569;&#34987;&#24341;&#29992;&#65306;"&#19968;&#20010;&#20174;&#38646;&#24320;&#22987;&#35774;&#35745;&#30340;&#22797;&#26434;&#31995;&#32479;&#27704;&#36828;&#19981;&#20250;&#26377;&#25928;&#65292;&#20320;&#24517;&#39035;&#20174;&#19968;&#20010;&#21487;&#20197;&#36816;&#34892;&#30340;&#31616;&#21333;&#31995;&#32479;&#24320;&#22987;&#12290;"
+
+</li>
+<li>&#23431;&#23449;&#26377;&#20004;&#31181;&#21487;&#33021;&#65306;&#35201;&#20040;&#25105;&#20204;&#26159;&#23396;&#29420;&#30340;&#65292;&#35201;&#20040;&#25105;&#20204;&#24182;&#19981;&#23396;&#29420;&#12290;&#36825;&#20004;&#31181;&#21487;&#33021;&#24615;&#37117;&#21516;&#26679;&#20196;&#20154;&#24656;&#24807;&#12290;
+
+</li>
+<li>&#22826;&#38451;&#32469;&#38134;&#27827;&#31995;&#20844;&#36716;&#19968;&#22280;&#38656;&#35201;2.3&#20159;&#24180;&#65292;&#19978;&#19968;&#22280;&#30340;&#26102;&#20505;&#65292;&#22320;&#29699;&#30340;&#20027;&#23472;&#36824;&#26159;&#24656;&#40857;&#12290;
+
+</li>
+<li>&#31185;&#23398;&#39033;&#30446;&#26085;&#30410;&#22823;&#22411;&#21270;&#21644;&#21046;&#24230;&#21270;&#65292;&#20351;&#24471;&#20010;&#20154;&#30340;&#22909;&#22855;&#24515;&#21644;&#21019;&#26032;&#65292;&#23545;&#20110;&#31185;&#23398;&#30340;&#25512;&#21160;&#27491;&#22312;&#20943;&#24369;&#12290;&#31185;&#23398;&#30340;&#36827;&#27493;&#36234;&#26469;&#36234;&#20381;&#38752;&#26377;&#25928;&#30340;&#32452;&#32455;&#21644;&#22823;&#37327;&#30340;&#25237;&#20837;&#12290;
+
+</li>
+<li>&#38500;&#38750;&#20320;&#21442;&#19982;&#36807;&#21382;&#21490;&#36951;&#30041;&#39033;&#30446;&#65292;&#21542;&#21017;&#20320;&#19981;&#33021;&#33258;&#31216;&#39640;&#32423;&#24037;&#31243;&#24072;&#12290;
+
+</li>
+<li>&#20197;&#21069;&#30340;&#23567;&#22242;&#38431;&#26159;1&#21517;&#39640;&#32423;&#24320;&#21457;&#20154;&#21592; + 5&#21517;&#21021;&#32423;&#24320;&#21457;&#20154;&#21592;&#65292;&#20197;&#21518;&#26159;1&#21517;&#39640;&#32423;&#24320;&#21457;&#20154;&#21592; + AI &#22823;&#27169;&#22411;&#12290;
+
+</li>
+<li>&#25105;&#25171;&#36172;&#65292;&#20197;&#21518;&#30340;&#24037;&#31243;&#24072;&#24517;&#39035;&#28145;&#20837;&#24213;&#23618;&#65292;&#26356;&#25509;&#36817;&#30789;&#29255;&#30340;&#23618;&#38754;&#12290;&#24320;&#21457;&#24212;&#29992;&#31243;&#24207;&#23558;&#19981;&#20877;&#38656;&#35201;&#31934;&#36890;&#25216;&#26415;&#30340;&#20154;&#65292;AI &#35753;&#27599;&#20010;&#20154;&#37117;&#21487;&#20197;&#24320;&#21457;&#33258;&#24049;&#30340;&#24212;&#29992;&#31243;&#24207;&#12290;
+
+</li>
+<li>&#20154;&#19982;&#20154;&#30340;&#25910;&#20837;&#19981;&#19968;&#26679;&#65292;&#21407;&#22240;&#19981;&#26159;&#30002;&#27604;&#20057;&#26356;&#21162;&#21147;&#65292;&#32780;&#26159;&#24456;&#22810;&#22806;&#37096;&#22240;&#32032;&#32508;&#21512;&#36215;&#26469;&#30340;&#32467;&#26524;&#12290;
+
+</li>
+<li>&#19968;&#20010;&#20154;&#22914;&#26524;&#23558;&#20182;&#33258;&#24049;&#25551;&#36848;&#24471;&#24456;&#22909;&#30340;&#35805;&#65292;&#20182;&#21313;&#26377;&#20843;&#20061;&#26159;&#22312;&#25746;&#35854;&#65292;&#22240;&#20026;&#20219;&#20309;&#29983;&#21629;&#20174;&#20869;&#37096;&#23457;&#35270;&#37117;&#21482;&#19981;&#36807;&#26159;&#19968;&#31995;&#21015;&#30340;&#22833;&#36133;&#12290;
+
+</li>
+<li>&#12298;&#19990;&#30028;&#19978;&#25152;&#26377;&#30340;&#26032;&#20896;&#30149;&#27602;&#21487;&#20197;&#35013;&#36827;&#19968;&#32592;&#21487;&#20048;&#12299;
+
+</li>
+<li>&#30693;&#35782;&#30340;&#35781;&#21650;&#65288;Curse of knowledge&#65289;&#26159;&#19968;&#31181;&#35748;&#30693;&#20559;&#24046;&#65292;&#25351;&#30340;&#26159;&#19982;&#20182;&#20154;&#20132;&#27969;&#26102;&#65292;&#20320;&#19981;&#30693;&#19981;&#35273;&#22320;&#20551;&#35774;&#23545;&#26041;&#25317;&#26377;&#36319;&#20320;&#30456;&#20284;&#30340;&#35748;&#30693;&#65292;&#33021;&#22815;&#29702;&#35299;&#20320;&#30340;&#24847;&#24605;&#12290;
+
+</li>
+<li>&#22914;&#26524;&#26500;&#24314;&#19968;&#20010;&#31995;&#32479;&#38656;&#35201;&#33457;&#36153;&#22823;&#37327;&#26102;&#38388;&#65292;&#37027;&#20040;&#29702;&#35299;&#23427;&#20063;&#23558;&#33457;&#36153;&#22823;&#37327;&#26102;&#38388;&#12290;
+
+</li>
+
+</ul>
+</li>
+<li>IT
+<ul><li>raft&#31639;&#27861;
+<ul><li><a href="https://thesecretlivesofdata.com/raft/" target="_blank"><span class=l>~</span>&nbsp;https://thesecretlivesofdata.com/raft/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#25163;&#20889;&#20195;&#30721;&#35782;&#21035;
+
+</li>
+<li>kosmi-&#20849;&#20139;&#35266;&#30475;&#35270;&#39057;
+
+</li>
+<li>github&#27704;&#20037;&#20195;&#30721;&#20445;&#23384;&#35745;&#21010;
+<ul><li><a href="https://github.com/github/archive-program/blob/master/GUIDE_zh.md" target="_blank"><span class=l>~</span>&nbsp;https://github.com/github/archive-program/blob/master/GUIDE_zh.md
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>hacknews&#27599;&#26085;top&#26465;&#30446;
+<ul><li><a href="https://github.com/headllines/hackernews-daily/issues" target="_blank"><span class=l>~</span>&nbsp;https://github.com/headllines/hackernews-daily/issues
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>sreenly&#23558;&#25130;&#22270;&#36716;&#25442;&#25104;web&#39029;&#38754;&#31034;&#24847;&#22270;
+
+</li>
+<li>beeware&#25171;&#21253;python&#31243;&#24207;&#36328;&#24179;&#21488;
+
+</li>
+<li>go&#22270;&#29255;&#29983;&#25104;&#22120;
+<ul><li><a href="https://github.com/blushft/go-diagrams" target="_blank"><span class=l>~</span>&nbsp;https://github.com/blushft/go-diagrams
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#24037;&#20855;
+<ul><li>duf&#30913;&#30424;&#20998;&#26512;&#24037;&#20855;
+
+</li>
+<li>pup&#35299;&#26512;html&#65292;&#31867;&#20284;jq
+
+</li>
+<li>Asmrion &#29983;&#25928;&#32593;&#31449;
+
+</li>
+<li>markdwon&#21487;&#20197;&#26174;&#31034;diff&#25928;&#26524;
+<ul><li><a href="https://blog.alispit.tel/create-a-git-diff-in-markdown/" target="_blank"><span class=l>~</span>&nbsp;https://blog.alispit.tel/create-a-git-diff-in-markdown/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#30693;&#35782;&#22270;&#35889;vs code&#25554;&#20214;
+<ul><li><a href="https://www.dendron.so/" target="_blank"><span class=l>~</span>&nbsp;https://www.dendron.so/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#27491;&#21017;&#34920;&#36798;&#24335;&#36716;&#25442;&#25104;&#22270;&#29255;
+<ul><li><a href="https://regexper.com/" target="_blank"><span class=l>~</span>&nbsp;https://regexper.com/
+</a>
+
+</li>
+<li><a href="https://regexlib.com/" target="_blank"><span class=l>~</span>&nbsp;https://regexlib.com/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#25991;&#20214;&#26684;&#24335;wiki
+<ul><li><a href="http://fileformats.archiveteam.org/wiki/Main_Page" target="_blank"><span class=l>~</span>&nbsp;fileformats.archiveteam.org &gt; Wiki &gt; Main Page
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>imgdiff
+
+</li>
+
+</ul>
+</li>
+<li>&#22823;&#25968;&#25454;&#23637;&#31034;
+<ul><li><a href="https://github.com/TurboWay/big_screen" target="_blank"><span class=l>~</span>&nbsp;https://github.com/TurboWay/big_screen
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>gRPC API
+<ul><li><a href="https://www.programmableweb.com/news/what-grpc-api-and-how-does-it-work/analysis/2020/10/08" target="_blank"><span class=l>~</span>&nbsp;https://www.programmableweb.com/news/what-grpc-api-and-how-does-it-work/analysis/2020/10/08
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#24320;&#28304;&#20316;&#32773;&#30340;9&#20010;&#38454;&#27573;
+<ul><li><a href="https://nibblestew.blogspot.com/2020/11/the-nine-phases-of-open-source-project.html" target="_blank"><span class=l>~</span>&nbsp;https://nibblestew.blogspot.com/2020/11/the-nine-phases-of-open-source-project.html
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#20070;&#31821;
+<ul><li>&#32534;&#31243;&#20043;&#36947;
+<ul><li><a href="https://github.com/yikeke/tao-of-programming" target="_blank"><span class=l>~</span>&nbsp;https://github.com/yikeke/tao-of-programming
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#26426;&#22120;&#23398;&#20064;&#20070;&#21333;
+<ul><li><a href="http://matpalm.com/blog/cool_machine_learning_books/" target="_blank"><span class=l>~</span>&nbsp;matpalm.com &gt; Blog &gt; Cool machine learning books
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#24314;&#35774;&#24615;&#36777;&#35770;&#25351;&#21335;
+<ul><li><a href="http://www.liamrosen.com/arguments.html" target="_blank"><span class=l>~</span>&nbsp;liamrosen.com &gt; Arguments
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#21629;&#20196;&#34892;&#35774;&#35745;&#25351;&#21335;
+<ul><li><a href="https://clig.dev/" target="_blank"><span class=l>~</span>&nbsp;https://clig.dev/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>unix&#31995;&#32479;&#30340;&#35770;&#25991;
+<ul><li><a href="https://chsasank.com/classic_papers/unix-time-sharing-system.html" target="_blank"><span class=l>~</span>&nbsp;https://chsasank.com/classic_papers/unix-time-sharing-system.html
+</a>
+
+</li>
+<li>&#21078;&#26512;C&#35821;&#35328;
+<ul><li><a href="https://cjting.me/2020/12/10/tiny-x64-helloworld/" target="_blank"><span class=l>~</span>&nbsp;https://cjting.me/2020/12/10/tiny-x64-helloworld/
+</a>
+
+</li>
+
+</ul>
+</li>
+
+</ul>
+</li>
+<li>SRE&#23398;&#26657;
+<ul><li><a href="https://linkedin.github.io/school-of-sre/" target="_blank"><span class=l>~</span>&nbsp;https://linkedin.github.io/school-of-sre/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>python&#36164;&#26009;
+<ul><li><a href="https://www.pythonkitchen.com/legally-free-python-books-list/" target="_blank"><span class=l>~</span>&nbsp;https://www.pythonkitchen.com/legally-free-python-books-list/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#25105;&#30340;&#36719;&#20214;&#20844;&#29702;
+<ul><li><a href="https://martinrue.com/my-engineering-axioms/" target="_blank"><span class=l>~</span>&nbsp;https://martinrue.com/my-engineering-axioms/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>go&#39640;&#24615;&#33021;&#32534;&#31243;
+<ul><li><a href="https://github.com/geektutu/high-performance-go" target="_blank"><span class=l>~</span>&nbsp;https://github.com/geektutu/high-performance-go
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#19968;&#20010;&#32769;&#31243;&#24207;&#21592;&#30340;&#33258;&#36848;
+<ul><li><a href="https://www.toutiao.com/i6912037372054028804/" target="_blank"><span class=l>~</span>&nbsp;https://www.toutiao.com/i6912037372054028804/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#21518;&#31471;&#24320;&#21457;&#23398;&#20064;&#36335;&#32447;
+<ul><li><a href="https://roadmap.sh/backend" target="_blank"><span class=l>~</span>&nbsp;https://roadmap.sh/backend
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#21508;&#31181;&#30005;&#23376;&#25968;&#25454;
+<ul><li><a href="https://csgordon.github.io/books.html" target="_blank"><span class=l>~</span>&nbsp;https://csgordon.github.io/books.html
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>45&#24180;&#36719;&#20214;&#30340;&#32463;&#39564;
+<ul><li><a href="https://www.bti360.com/what-ive-learned-in-45-years-in-the-software-industry/" target="_blank"><span class=l>~</span>&nbsp;https://www.bti360.com/what-ive-learned-in-45-years-in-the-software-industry/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#35745;&#31639;&#26426;&#22270;&#24418;&#23398;
+<ul><li><a href="https://gabrielgambetta.com/computer-graphics-from-scratch/" target="_blank"><span class=l>~</span>&nbsp;https://gabrielgambetta.com/computer-graphics-from-scratch/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#35745;&#31639;&#26426;&#32593;&#32476;&#31995;&#32479;&#26041;&#27861;
+<ul><li><a href="https://book.systemsapproach.org/" target="_blank"><span class=l>~</span>&nbsp;https://book.systemsapproach.org/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>python&#21021;&#23398;&#25945;&#31243;
+<ul><li><a href="https://learnbyexample.github.io/100_page_python_intro/introduction.html" target="_blank"><span class=l>~</span>&nbsp;https://learnbyexample.github.io/100_page_python_intro/introduction.html
+</a>
+
+</li>
+
+</ul>
+</li>
+
+</ul>
+</li>
+<li>python
+<ul><li>vscode&#25554;&#20214;py&#35843;&#35797;&#21487;&#35270;&#21270;
+<ul><li><a href="https://github.com/laike9m/Cyberbrain" target="_blank"><span class=l>~</span>&nbsp;https://github.com/laike9m/Cyberbrain
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>python&#20316;&#32773;
+<ul><li><a href="https://neopythonic.blogspot.com/2016/04/kings-day-speech.html" target="_blank"><span class=l>~</span>&nbsp;https://neopythonic.blogspot.com/2016/04/kings-day-speech.html
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>python&#36719;&#20214;&#24037;&#31243;
+<ul><li><a href="https://merely-useful.github.io/py-rse/" target="_blank"><span class=l>~</span>&nbsp;https://merely-useful.github.io/py-rse/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>meta&#30340;&#31867;&#22411;&#26816;&#27979;&#24037;&#20855;
+<ul><li><a href="https://github.com/facebook/pyrefly/" target="_blank"><span class=l>~</span>&nbsp;https://github.com/facebook/pyrefly/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#27969;&#34892;&#30340;py&#24211;
+<ul><li><a href="https://tryolabs.com/blog/2020/12/21/top-10-python-libraries-of-2020/" target="_blank"><span class=l>~</span>&nbsp;https://tryolabs.com/blog/2020/12/21/top-10-python-libraries-of-2020/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>py&#25968;&#25454;&#32472;&#21046;&#24211;
+<ul><li><a href="https://github.com/hustcc/PyG2Plot" target="_blank"><span class=l>~</span>&nbsp;https://github.com/hustcc/PyG2Plot
+</a>
+
+</li>
+
+</ul>
+</li>
+
+</ul>
+</li>
+<li><span id="show1_2" class="foldclosed" onClick="show_folder('1_2')" style="POSITION: absolute">+</span> <span id="hide1_2" class="foldopened" onClick="hide_folder('1_2')">-</span>
+2020&#24180;&#32654;&#22269;&#31243;&#24207;&#21592;&#34218;&#36164;&#25253;&#21578;
+<ul id="fold1_2" style="POSITION: relative; VISIBILITY: visible;"><li><a href="https://www.levels.fyi/2020/" target="_blank"><span class=l>~</span>&nbsp;https://www.levels.fyi/2020/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#36807;&#21435;40&#24180;&#27969;&#34892;&#30340;&#25216;&#26415;&#20135;&#21697;
+<ul><li><a href="https://techrewind.co/" target="_blank"><span class=l>~</span>&nbsp;https://techrewind.co/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#20027;&#31649;&#24212;&#35813;&#32534;&#30721;&#21527;&#65311;
+<ul><li><a href="https://nngorok.com/managers-should-code-but-not-at-work" target="_blank"><span class=l>~</span>&nbsp;https://nngorok.com/managers-should-code-but-not-at-work
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#25163;&#26426;&#30340;linux&#26700;&#38754;
+<ul><li><a href="https://holdtherobot.com/blog/2025/05/11/linux-on-android-with-ar-glasses/" target="_blank"><span class=l>~</span>&nbsp;https://holdtherobot.com/blog/2025/05/11/linux-on-android-with-ar-glasses/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>AI
+<ul><li>cursor&#30340;&#26367;&#20195;
+<ul><li><a href="https://github.com/voideditor/void" target="_blank"><span class=l>~</span>&nbsp;https://github.com/voideditor/void
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>ai&#35821;&#38899;&#20811;&#38534;
+<ul><li><a href="https://aivoicecloning.io/" target="_blank"><span class=l>~</span>&nbsp;https://aivoicecloning.io/
+</a>
+
+</li>
+
+</ul>
+</li>
+
+</ul>
+</li>
+<li>C &#35821;&#35328;&#24456;&#20445;&#23432;&#65292;&#21464;&#21270;&#21644;&#22686;&#38271;&#38750;&#24120;&#32531;&#24930;&#12290;&#36825;&#20854;&#23454;&#26159;&#19968;&#39033;&#21560;&#24341;&#20154;&#30340;&#21151;&#33021;&#65292;&#24320;&#21457;&#20154;&#21592;&#24120;&#24120;&#20302;&#20272;&#20102;&#23427;&#12290;
+
+</li>
+<li>go
+<ul><li><a href="https://michael.stapelberg.ch/posts/2017-08-19-golang_favorite/" target="_blank"><span class=l>~</span>&nbsp;https://michael.stapelberg.ch/posts/2017-08-19-golang_favorite/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#36719;&#20214;&#30340;&#25237;&#20837;&#27604;&#20363;
+<ul><li><a href="https://blog.feenk.com/developers-spend-most-of-their-time-figuri-7aj1ocjhe765vvlln8qqbuhto/" target="_blank"><span class=l>~</span>&nbsp;https://blog.feenk.com/developers-spend-most-of-their-time-figuri-7aj1ocjhe765vvlln8qqbuhto/
+</a>
+
+</li>
+
+</ul>
+</li>
+
+</ul>
+</li>
+<li>&#33402;&#26415;
+<ul><li>&#20998;&#22411;
+<ul><li><a href="https://generativeartistry.com/tutorials/" target="_blank"><span class=l>~</span>&nbsp;https://generativeartistry.com/tutorials/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#22269;&#38469;&#31354;&#38388;&#31449;&#29031;&#29255;
+<ul><li><p><a href="https://www.dailymail.co.uk/sciencetech/article-8918425/Amazing-photos-capture-moment-ISS-passes-moon-sun.html" target="_blank"><span class=l>~</span>&nbsp;https://www.dailymail.co.uk/sciencetech/article-8918425/Amazing-photos-capture-moment-ISS-passes-moon-sun.html
+</a>
+</li>
+</ul>
+</li>
+<li>&#24180;&#24230;&#29305;&#20889;&#22823;&#36187;
+<ul><li><a href="https://www.theatlantic.com/photo/2020/11/winners-close-up-photographer-year/617070/" target="_blank"><span class=l>~</span>&nbsp;https://www.theatlantic.com/photo/2020/11/winners-close-up-photographer-year/617070/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>2020&#24180;&#31185;&#23398;&#21313;&#22823;&#29031;&#29255;
+<ul><li><a href="https://www.nature.com/immersive/d41586-020-03436-5/index.html" target="_blank"><span class=l>~</span>&nbsp;https://www.nature.com/immersive/d41586-020-03436-5/index.html
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#23558;&#22270;&#29255;&#36716;&#25442;&#25104;&#20960;&#20309;&#22270;&#24418;&#30340;&#27700;&#24425;&#30011;
+<ul><li><a href="https://www.geometrize.co.uk/" target="_blank"><span class=l>~</span>&nbsp;https://www.geometrize.co.uk/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>3D&#25171;&#21360;&#20113;&#20872;&#30707;&#31391;
+
+</li>
+<li>&#29031;&#29255;&#36716;&#25442;&#25104;&#32447;&#26465;&#30011;
+<ul><li><a href="https://github.com/vijishmadhavan/ArtLine" target="_blank"><span class=l>~</span>&nbsp;https://github.com/vijishmadhavan/ArtLine
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#35270;&#35273;&#38169;&#35273;
+<ul><li><a href="http://www.ritsumei.ac.jp/~akitaoka/index-e.html" target="_blank"><span class=l>~</span>&nbsp;ritsumei.ac.jp &gt; Akitaoka &gt; Index-e
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#26085;&#26412;&#21513;&#21338;&#21147;&#30340;&#30005;&#24433;&#22270;&#29255;
+<ul><li><a href="https://www.ghibli.jp/works/" target="_blank"><span class=l>~</span>&nbsp;https://www.ghibli.jp/works/
+</a>
+
+</li>
+
+</ul>
+</li>
+
+</ul>
+</li>
+<li>&#20892;&#19994;
+<ul><li>&#38463;&#32852;&#37195;&#30340;&#22402;&#30452;&#20892;&#19994;
+<ul><li>&#22478;&#24066;&#20854;&#23454;&#20063;&#21487;&#20197;&#65292;&#20013;&#22269;&#22320;&#22823;&#29289;&#21338;&#65292;&#30475;&#36215;&#26469;&#19981;&#38656;&#35201;
+
+</li>
+
+</ul>
+</li>
+<li>&#27743;&#35199;&#27686;&#27668;&#29699;&#21943;&#27922;&#20892;&#33647;
+
+</li>
+<li>&#21360;&#24230;&#22312;&#36816;&#27827;&#19978;&#25645;&#24314;&#22826;&#38451;&#33021;&#20809;&#20239;&#21457;&#30005;
+
+</li>
+<li>&#22478;&#24066;&#28783;&#20809;&#23548;&#33268;&#26118;&#34411;&#20943;&#23569;
+
+</li>
+<li>&#29275;&#33080;&#35782;&#21035;&#26367;&#20195;&#26631;&#31614;
+
+</li>
+<li>&#22266;&#27694;&#29577;&#31859;
+
+</li>
+<li>&#31881;&#33394;&#33760;&#33821;
+
+</li>
+<li>&#33258;&#27975;&#27700;&#22303;&#22756;
+
+</li>
+
+</ul>
+</li>
+<li>&#25968;&#23398;
+<ul><li>arctan&#20989;&#25968;&#30340;&#24212;&#29992;
+<ul><li><a href="https://mp.weixin.qq.com/s/ig_FTMp6XbbSE7q-XR70fA" target="_blank"><span class=l>~</span>&nbsp;https://mp.weixin.qq.com/s/ig_FTMp6XbbSE7q-XR70fA
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#29109;&#30340;&#32650;&#32676;&#35299;&#37322;
+<ul><li><a href="https://aatishb.com/entropy/" target="_blank"><span class=l>~</span>&nbsp;https://aatishb.com/entropy/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#19981;&#21487;&#33021;&#30340;&#20960;&#20309;&#22270;&#24418;
+<ul><li><a href="https://im-possible.info/english/library/index.html" target="_blank"><span class=l>~</span>&nbsp;https://im-possible.info/english/library/index.html
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#21019;&#19994;&#30340;&#26102;&#20505;&#65292;&#35201;&#32771;&#34385;&#21019;&#19994;&#26041;&#21521;&#26159;&#20984;&#20989;&#25968;&#36824;&#26159;&#20985;&#20989;&#25968;
+
+</li>
+<li>1/89&#20998;&#25968;&#26159;&#20197;&#26000;&#27874;&#37027;&#22865;&#32467;&#23614;&#23567;&#25968;&#30340;&#20043;&#21644;
+<ul><li><a href="http://www2.math.ou.edu/~dmccullough/teaching/miscellanea/miner.html" target="_blank"><span class=l>~</span>&nbsp;www2.math.ou.edu &gt; Dmccullough &gt; Teaching &gt; Miscellanea &gt; Miner
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#32447;&#24615;&#20195;&#25968;&#21021;&#32423;&#25945;&#26448;
+<ul><li><a href="https://hefferon.net/linearalgebra/" target="_blank"><span class=l>~</span>&nbsp;https://hefferon.net/linearalgebra/
+</a>
+
+</li>
+<li><a href="https://pabloinsente.github.io/intro-linear-algebra" target="_blank"><span class=l>~</span>&nbsp;https://pabloinsente.github.io/intro-linear-algebra
+</a>
+<ul><li>&#26426;&#22120;&#23398;&#20064;&#30340;&#32447;&#24615;&#20195;&#25968;
+
+</li>
+
+</ul>
+</li>
+
+</ul>
+</li>
+<li>&#20613;&#37324;&#21494;&#21464;&#25442;&#30340;&#21487;&#35270;&#21270;&#35299;&#37322;
+<ul><li><a href="http://www.jezzamon.com/fourier/index.html" target="_blank"><span class=l>~</span>&nbsp;jezzamon.com &gt; Fourier &gt; Index
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#25353;&#20132;&#26131;&#37329;&#39069;&#21644;&#20132;&#26131;&#39057;&#29575;&#32472;&#21046;&#22352;&#26631;&#24418;&#25104;4&#20010;&#35937;&#38480;
+<ul><li><a href="https://acrowdedspace.com/post/116567620957/vertical-or-horizontal" target="_blank"><span class=l>~</span>&nbsp;https://acrowdedspace.com/post/116567620957/vertical-or-horizontal
+</a>
+
+</li>
+<li>&#39640;&#20215;&#20540;&#20302;&#39057;&#21644;&#20302;&#20215;&#20540;&#39640;&#39057;&#30340;&#34892;&#19994;&#36866;&#21512;&#21019;&#19994;
+
+</li>
+<li>&#39640;&#20215;&#20540;&#39640;&#39057;&#30340;&#34892;&#19994;&#22826;&#23569;&#20102;&#65292;&#20302;&#39057;&#20302;&#20215;&#20540;&#30340;&#27809;&#27861;&#30408;&#21033;
+
+</li>
+
+</ul>
+</li>
+<li>&#26757;&#26862;&#25968;&#25628;&#32034;&#35745;&#21010;
+<ul><li><a href="https://www.mersenne.org/various/history.php" target="_blank"><span class=l>~</span>&nbsp;https://www.mersenne.org/various/history.php
+</a>
+
+</li>
+
+</ul>
+</li>
+<li><span id="show1_3" class="foldclosed" onClick="show_folder('1_3')" style="POSITION: absolute">+</span> <span id="hide1_3" class="foldopened" onClick="hide_folder('1_3')">-</span>
+&#23398;&#32534;&#31243;&#19981;&#19968;&#23450;&#35201;&#23398;&#25968;&#23398;
+<ul id="fold1_3" style="POSITION: relative; VISIBILITY: visible;"><li><a href="https://lispmachine.wordpress.com/2014/12/05/how-much-math-you-need-for-programming/" target="_blank"><span class=l>~</span>&nbsp;https://lispmachine.wordpress.com/2014/12/05/how-much-math-you-need-for-programming/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#25968;&#23383;&#38190;&#30424;&#30340;&#21382;&#21490;
+<ul><li><a href="https://www.doc.cc/articles/a-brief-history-of-the-numeric-keypad" target="_blank"><span class=l>~</span>&nbsp;https://www.doc.cc/articles/a-brief-history-of-the-numeric-keypad
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#33258;&#21160;&#25968;&#23398;&#24314;&#27169;
+<ul><li><a href="https://github.com/jihe520/MathModelAgent" target="_blank"><span class=l>~</span>&nbsp;https://github.com/jihe520/MathModelAgent
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>2020&#25968;&#23398;&#33402;&#26415;&#23637;
+<ul><li><a href="http://www.ams.org/publicoutreach/math-imagery/2020-Exhibition" target="_blank"><span class=l>~</span>&nbsp;ams.org &gt; Publicoutreach &gt; Math-imagery &gt; 2020-Exhibition
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#26053;&#34892;&#32972;&#21253;&#26368;&#30701;&#36335;&#24452;&#38382;&#39064;
+<ul><li><a href="https://baike.baidu.com/item/%E6%97%85%E8%A1%8C%E5%95%86%E9%97%AE%E9%A2%98/7737042" target="_blank"><span class=l>~</span>&nbsp;https://baike.baidu.com/item/%E6%97%85%E8%A1%8C%E5%95%86%E9%97%AE%E9%A2%98/7737042
+</a>
+
+</li>
+
+</ul>
+</li>
+
+</ul>
+</li>
+<li>&#21457;&#29616;
+<ul><li>&#22982;&#28504;&#24052;&#29616;&#35937;
+
+</li>
+<li>&#33258;&#28982;&#26434;&#24535;2020&#24180;&#21313;&#22823;&#31185;&#23398;&#21457;&#29616;
+<ul><li><a href="https://mp.weixin.qq.com/s/CVzJjOq87FTYjwRSno04yQ" target="_blank"><span class=l>~</span>&nbsp;https://mp.weixin.qq.com/s/CVzJjOq87FTYjwRSno04yQ
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#21271;&#26497;&#31185;&#32771;
+<ul><li><a href="https://mp.weixin.qq.com/s/tPyLof_sz2wMlNT0BZR0Lw" target="_blank"><span class=l>~</span>&nbsp;https://mp.weixin.qq.com/s/tPyLof_sz2wMlNT0BZR0Lw
+</a>
+
+</li>
+
+</ul>
+</li>
+
+</ul>
+</li>
+<li>&#29615;&#22659;
+<ul><li>&#22609;&#26009;&#22403;&#22334;&#26143;&#29699;
+
+</li>
+<li>&#39044;&#27979;2030&#24180;&#27668;&#28201;&#19978;&#21319;1.5&#25668;&#27663;&#24230;&#65292;&#27700;&#30005;&#28040;&#32791;&#22686;&#21152;
+
+</li>
+<li>&#22320;&#29699;&#24037;&#31243;
+<ul><li>&#20351;&#22320;&#29699;&#38477;&#28201;&#30340;&#24037;&#31243;
+
+</li>
+<li>&#38590;&#36947;&#19981;&#26159;&#22810;&#31181;&#26641;&#65292;&#29992;&#26032;&#33021;&#28304;&#21527;&#65311;
+
+</li>
+
+</ul>
+</li>
+<li>&#26085;&#26412;&#30340;&#27682;&#35745;&#21010;
+
+</li>
+<li>&#20025;&#40614;&#20351;&#29992;&#28082;&#24577;&#27688;&#20316;&#20026;&#29123;&#26009;&#23454;&#39564;&#33337;
+
+</li>
+<li>&#38738;&#28023;&#20809;&#20239;
+
+</li>
+
+</ul>
+</li>
+<li>&#35748;&#30693;
+<ul><li>&#24605;&#32500;&#20108;&#20540;&#36923;&#36753;&#21644;&#19977;&#20540;&#36923;&#36753;
+
+</li>
+<li>&#24555;&#33021;&#21147;&#21462;&#20915;&#20110;&#22825;&#36171;&#65292;&#24930;&#33021;&#21147;&#21462;&#20915;&#20110;&#21162;&#21147;
+
+</li>
+<li>2&#20998;&#38047;&#21407;&#21017;
+<ul><li>&#24456;&#38590;&#24320;&#22987;&#25191;&#34892;&#26576;&#39033;&#20219;&#21153;&#26102;&#65292;&#21487;&#20197;&#35797;&#35797;&#23558;&#20854;&#32553;&#20943;&#25104;2&#20998;&#38047;&#30340;&#29256;&#26412;
+
+</li>
+<li>&#35835;&#19968;&#26412;&#20070;-&gt;&#35835;&#19968;&#39029;&#20070;
+
+</li>
+
+</ul>
+</li>
+<li>&#20114;&#32852;&#32593;&#23089;&#20048;&#65292;&#23454;&#38469;&#19978;&#65292;&#26159;&#20154;&#31867;&#26377;&#21490;&#20197;&#26469;&#31532;&#19968;&#31181;&#65288;&#25509;&#36817;&#65289;&#20813;&#36153;&#30340;&#22823;&#20247;&#23089;&#20048;&#26041;&#24335;&#12290;
+
+</li>
+<li>&#24184;&#36816;&#20844;&#24335;
+<ul><li>=&#20320;&#30340;&#20934;&#22791;*&#20320;&#30340;&#26426;&#20250;
+
+</li>
+
+</ul>
+</li>
+<li>&#21033;&#29305;&#20237;&#24503;&#22855;&#36857;&#23450;&#24459;
+<ul><li><a href="https://www.collaborativefund.com/blog/save-like-a-pessimist-invest-like-an-optimist/" target="_blank"><span class=l>~</span>&nbsp;https://www.collaborativefund.com/blog/save-like-a-pessimist-invest-like-an-optimist/
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#26519;&#36842;&#25928;&#24212;
+<ul><li><a href="https://zh.wikipedia.org/zh-cn/%E6%9E%97%E8%BF%AA%E6%95%88%E5%BA%94" target="_blank"><span class=l>~</span>&nbsp;https://zh.wikipedia.org/zh-cn/%E6%9E%97%E8%BF%AA%E6%95%88%E5%BA%94
+</a>
+
+</li>
+
+</ul>
+</li>
+<li>&#21187;&#20848;&#22810;&#37324;&#23612;&#23450;&#24459;&#65292;&#21448;&#31216;&#35875;&#35328;&#19981;&#23545;&#31216;&#21407;&#29702;&#65292;&#23427;&#25351;&#20986;&#20102;&#25209;&#39539;&#32593;&#32476;&#35875;&#35328;&#30340;&#38590;&#24230;&#65306;"&#21453;&#39539;&#35875;&#35328;&#25152;&#38656;&#30340;&#33021;&#37327;&#27604;&#20135;&#29983;&#35875;&#35328;&#35201;&#39640;&#19968;&#20010;&#25968;&#37327;&#32423;&#12290;"
+
+</li>
+
+</ul>
+</li>
+
+</ul><SCRIPT type="text/javascript">
+fold_document();
+</SCRIPT>
+</body>
+</html>
