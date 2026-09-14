@@ -96,6 +96,9 @@
 <node CREATED="1748865865656" LINK="https://github.com/leereilly/games" MODIFIED="1748865865656" TEXT="https://github.com/leereilly/games"/>
 </node>
 <node CREATED="1749369580147" ID="ID_655857057" MODIFIED="1749369582757" TEXT="AI NPC"/>
+<node CREATED="1760097427120" ID="ID_669261126" MODIFIED="1760097437250" TEXT="&#x5929;&#x5bab;&#x6298;&#x7eb8;">
+<node CREATED="1760097438142" LINK="https://axmpaperspacescalemodels.com/wp-content/uploads/upcp-product-file-uploads/AXM_Tianhe_Core_Module.pdf" MODIFIED="1760097438142" TEXT="https://axmpaperspacescalemodels.com/wp-content/uploads/upcp-product-file-uploads/AXM_Tianhe_Core_Module.pdf"/>
+</node>
 </node>
 </node>
 </node>
@@ -159,6 +162,7 @@
 <node CREATED="1748184057529" LINK="https://www.androidauthority.com/android-desktop-mode-leak-3550321/" MODIFIED="1748184057529" TEXT="https://www.androidauthority.com/android-desktop-mode-leak-3550321/"/>
 </node>
 <node CREATED="1749368821379" ID="ID_558240889" MODIFIED="1749368825835" TEXT="&#x6ce2;&#x6d6a;&#x53d1;&#x7535;"/>
+<node CREATED="1758946308004" MODIFIED="1758946308004" TEXT="&#x6570;&#x5b57;&#x753b;&#x6846;"/>
 </node>
 <node CREATED="1743948719324" ID="ID_614088456" MODIFIED="1749369606199" POSITION="left" TEXT="&#x53d1;&#x660e;">
 <node CREATED="1743948721833" ID="ID_1351069355" MODIFIED="1743948730103" TEXT="&#x964d;&#x566a;&#x7a97;&#x6237;">
@@ -304,7 +308,7 @@
 <node CREATED="1750743344297" LINK="https://subway.cuvii.dev/" MODIFIED="1750743344297" TEXT="https://subway.cuvii.dev/"/>
 </node>
 </node>
-<node CREATED="1743949964351" ID="ID_1273711852" MODIFIED="1748182083866" POSITION="right" TEXT="&#x8a00;&#x8bba;">
+<node CREATED="1743949964351" ID="ID_1273711852" MODIFIED="1760252500714" POSITION="right" TEXT="&#x8a00;&#x8bba;">
 <node CREATED="1743949968583" ID="ID_1096018541" MODIFIED="1743949987595" TEXT="&#x4e0d;&#x7ba1;&#x4ec0;&#x4e48;&#x4e8b;&#x60c5;&#xff0c;&#x6211;&#x90fd;&#x4f1a;&#x51ed;&#x76f4;&#x89c9;&#x5f97;&#x5230;&#x4e00;&#x4e2a;&#x7ed3;&#x8bba;&#xff0c;&#x8fd9;&#x5c31;&#x662f;&quot;&#x5f3a;&#x89c2;&#x70b9;&quot;&#xff1b;&#x53ea;&#x8981;&#x6709;&#x4efb;&#x4f55;&#x4e0e;&#x7ed3;&#x8bba;&#x76f8;&#x6096;&#x7684;&#x4fe1;&#x606f;&#xff0c;&#x6211;&#x5c31;&#x4f1a;&#x4fee;&#x6b63;&#x81ea;&#x5df1;&#x7684;&#x89c2;&#x70b9;&#xff0c;&#x8fd9;&#x5c31;&#x662f;&quot;&#x5f31;&#x7acb;&#x573a;&quot;"/>
 <node CREATED="1744367242908" ID="ID_806728587" MODIFIED="1744367247827" TEXT="&#x8868;&#x8fbe;&#x5c31;&#x662f;&#x538b;&#x7f29;">
 <node CREATED="1744367653050" ID="ID_1828890659" MODIFIED="1744367653050" TEXT="&#x5236;&#x4f5c;&#x4e00;&#x52a0;&#x4ed1;&#x7cd6;&#x6d46;&#x9700;&#x8981;50&#x52a0;&#x4ed1;&#x7684;&#x679c;&#x6c41;&#xff0c;&#x8868;&#x8fbe;&#x4e5f;&#x662f;&#x8fd9;&#x6837;&#xff0c;&#x4f60;&#x8981;&#x628a;&#x60f3;&#x6cd5;&#x4ee5;&#x538b;&#x7f29;&#x540e;&#x7684;&#x5f62;&#x5f0f;&#x5c55;&#x793a;&#x51fa;&#x6765;&#x3002;"/>
@@ -330,15 +334,37 @@
 <node CREATED="1748184615439" MODIFIED="1748184615439" TEXT="&#x9664;&#x975e;&#x4f60;&#x53c2;&#x4e0e;&#x8fc7;&#x5386;&#x53f2;&#x9057;&#x7559;&#x9879;&#x76ee;&#xff0c;&#x5426;&#x5219;&#x4f60;&#x4e0d;&#x80fd;&#x81ea;&#x79f0;&#x9ad8;&#x7ea7;&#x5de5;&#x7a0b;&#x5e08;&#x3002;"/>
 <node CREATED="1748184641295" MODIFIED="1748184641295" TEXT="&#x4ee5;&#x524d;&#x7684;&#x5c0f;&#x56e2;&#x961f;&#x662f;1&#x540d;&#x9ad8;&#x7ea7;&#x5f00;&#x53d1;&#x4eba;&#x5458; + 5&#x540d;&#x521d;&#x7ea7;&#x5f00;&#x53d1;&#x4eba;&#x5458;&#xff0c;&#x4ee5;&#x540e;&#x662f;1&#x540d;&#x9ad8;&#x7ea7;&#x5f00;&#x53d1;&#x4eba;&#x5458; + AI &#x5927;&#x6a21;&#x578b;&#x3002;"/>
 <node CREATED="1748184661105" MODIFIED="1748184661105" TEXT="&#x6211;&#x6253;&#x8d4c;&#xff0c;&#x4ee5;&#x540e;&#x7684;&#x5de5;&#x7a0b;&#x5e08;&#x5fc5;&#x987b;&#x6df1;&#x5165;&#x5e95;&#x5c42;&#xff0c;&#x66f4;&#x63a5;&#x8fd1;&#x7845;&#x7247;&#x7684;&#x5c42;&#x9762;&#x3002;&#x5f00;&#x53d1;&#x5e94;&#x7528;&#x7a0b;&#x5e8f;&#x5c06;&#x4e0d;&#x518d;&#x9700;&#x8981;&#x7cbe;&#x901a;&#x6280;&#x672f;&#x7684;&#x4eba;&#xff0c;AI &#x8ba9;&#x6bcf;&#x4e2a;&#x4eba;&#x90fd;&#x53ef;&#x4ee5;&#x5f00;&#x53d1;&#x81ea;&#x5df1;&#x7684;&#x5e94;&#x7528;&#x7a0b;&#x5e8f;&#x3002;"/>
-<node CREATED="1748865437090" MODIFIED="1748865437090" TEXT="&#x4eba;&#x4e0e;&#x4eba;&#x7684;&#x6536;&#x5165;&#x4e0d;&#x4e00;&#x6837;&#xff0c;&#x539f;&#x56e0;&#x4e0d;&#x662f;&#x7532;&#x6bd4;&#x4e59;&#x66f4;&#x52aa;&#x529b;&#xff0c;&#x800c;&#x662f;&#x5f88;&#x591a;&#x5916;&#x90e8;&#x56e0;&#x7d20;&#x7efc;&#x5408;&#x8d77;&#x6765;&#x7684;&#x7ed3;&#x679c;&#x3002;"/>
-<node CREATED="1748870635180" MODIFIED="1748870635180" TEXT="&#x4e00;&#x4e2a;&#x4eba;&#x5982;&#x679c;&#x5c06;&#x4ed6;&#x81ea;&#x5df1;&#x63cf;&#x8ff0;&#x5f97;&#x5f88;&#x597d;&#x7684;&#x8bdd;&#xff0c;&#x4ed6;&#x5341;&#x6709;&#x516b;&#x4e5d;&#x662f;&#x5728;&#x6492;&#x8c0e;&#xff0c;&#x56e0;&#x4e3a;&#x4efb;&#x4f55;&#x751f;&#x547d;&#x4ece;&#x5185;&#x90e8;&#x5ba1;&#x89c6;&#x90fd;&#x53ea;&#x4e0d;&#x8fc7;&#x662f;&#x4e00;&#x7cfb;&#x5217;&#x7684;&#x5931;&#x8d25;&#x3002;"/>
+<node CREATED="1748865437090" ID="ID_400605026" MODIFIED="1748865437090" TEXT="&#x4eba;&#x4e0e;&#x4eba;&#x7684;&#x6536;&#x5165;&#x4e0d;&#x4e00;&#x6837;&#xff0c;&#x539f;&#x56e0;&#x4e0d;&#x662f;&#x7532;&#x6bd4;&#x4e59;&#x66f4;&#x52aa;&#x529b;&#xff0c;&#x800c;&#x662f;&#x5f88;&#x591a;&#x5916;&#x90e8;&#x56e0;&#x7d20;&#x7efc;&#x5408;&#x8d77;&#x6765;&#x7684;&#x7ed3;&#x679c;&#x3002;">
+<node CREATED="1758880220549" MODIFIED="1758880220549" TEXT="&#x4f60;&#x9700;&#x8981;&#x7684;&#x4e0d;&#x662f;&quot;&#x6c34;&#x5e73;&#x65b9;&#x5411;&#x7684;&#x52aa;&#x529b;&quot;&#xff0c;&#x800c;&#x662f;&quot;&#x5782;&#x76f4;&#x65b9;&#x5411;&#x7684;&#x52aa;&#x529b;&quot;&#x3002;"/>
+</node>
+<node CREATED="1748870635180" ID="ID_163797394" MODIFIED="1748870635180" TEXT="&#x4e00;&#x4e2a;&#x4eba;&#x5982;&#x679c;&#x5c06;&#x4ed6;&#x81ea;&#x5df1;&#x63cf;&#x8ff0;&#x5f97;&#x5f88;&#x597d;&#x7684;&#x8bdd;&#xff0c;&#x4ed6;&#x5341;&#x6709;&#x516b;&#x4e5d;&#x662f;&#x5728;&#x6492;&#x8c0e;&#xff0c;&#x56e0;&#x4e3a;&#x4efb;&#x4f55;&#x751f;&#x547d;&#x4ece;&#x5185;&#x90e8;&#x5ba1;&#x89c6;&#x90fd;&#x53ea;&#x4e0d;&#x8fc7;&#x662f;&#x4e00;&#x7cfb;&#x5217;&#x7684;&#x5931;&#x8d25;&#x3002;"/>
 <node CREATED="1749369485799" MODIFIED="1749369485799" TEXT="&#x300a;&#x4e16;&#x754c;&#x4e0a;&#x6240;&#x6709;&#x7684;&#x65b0;&#x51a0;&#x75c5;&#x6bd2;&#x53ef;&#x4ee5;&#x88c5;&#x8fdb;&#x4e00;&#x7f50;&#x53ef;&#x4e50;&#x300b;"/>
 <node CREATED="1749369503827" MODIFIED="1749369503827" TEXT="&#x77e5;&#x8bc6;&#x7684;&#x8bc5;&#x5492;&#xff08;Curse of knowledge&#xff09;&#x662f;&#x4e00;&#x79cd;&#x8ba4;&#x77e5;&#x504f;&#x5dee;&#xff0c;&#x6307;&#x7684;&#x662f;&#x4e0e;&#x4ed6;&#x4eba;&#x4ea4;&#x6d41;&#x65f6;&#xff0c;&#x4f60;&#x4e0d;&#x77e5;&#x4e0d;&#x89c9;&#x5730;&#x5047;&#x8bbe;&#x5bf9;&#x65b9;&#x62e5;&#x6709;&#x8ddf;&#x4f60;&#x76f8;&#x4f3c;&#x7684;&#x8ba4;&#x77e5;&#xff0c;&#x80fd;&#x591f;&#x7406;&#x89e3;&#x4f60;&#x7684;&#x610f;&#x601d;&#x3002;"/>
 <node CREATED="1749369518270" MODIFIED="1749369518270" TEXT="&#x5982;&#x679c;&#x6784;&#x5efa;&#x4e00;&#x4e2a;&#x7cfb;&#x7edf;&#x9700;&#x8981;&#x82b1;&#x8d39;&#x5927;&#x91cf;&#x65f6;&#x95f4;&#xff0c;&#x90a3;&#x4e48;&#x7406;&#x89e3;&#x5b83;&#x4e5f;&#x5c06;&#x82b1;&#x8d39;&#x5927;&#x91cf;&#x65f6;&#x95f4;&#x3002;"/>
+<node CREATED="1758880779576" ID="ID_1500408902" MODIFIED="1758880779576" TEXT="&#x97f3;&#x4e50;&#x7684;&#x9ec4;&#x91d1;&#x5e74;&#x4ee3;&#xff0c;&#x5176;&#x5b9e;&#x662f;&#x5b83;&#x7a00;&#x7f3a;&#x7684;&#x5e74;&#x4ee3;">
+<node CREATED="1758880797632" MODIFIED="1758880797632" TEXT="&#x7a00;&#x7f3a;&#x5e74;&#x4ee3;&#x4e0d;&#x4ec5;&#x8bde;&#x751f;&#x5927;&#x5e08;&#xff0c;&#x4e5f;&#x4f1a;&#x8bde;&#x751f;&#x5927;&#x516c;&#x53f8;&#x3002;"/>
+</node>
+<node CREATED="1758944220953" MODIFIED="1758944220953" TEXT="2020&#x5e74;&#xff0c;&#x97f3;&#x4e50;&#x4ea7;&#x4e1a;&#x7684;&#x603b;&#x6536;&#x5165;&#x4e0d;&#x5230;200&#x4ebf;&#x7f8e;&#x5143;&#xff0c;&#x662f;20&#x5e74;&#x524d;&#x7684;&#x4e00;&#x534a;&#x3002;&#x6d41;&#x5a92;&#x4f53;&#x7684;&#x53d1;&#x5c55;&#xff0c;&#x5927;&#x5927;&#x7f29;&#x5c0f;&#x4e86;&#x97f3;&#x4e50;&#x5e02;&#x573a;&#x7684;&#x4ea7;&#x503c;&#x3002;"/>
+<node CREATED="1758944245797" MODIFIED="1758944245797" TEXT="&#x5982;&#x679c;&#x4f60;&#x81ea;&#x5df1;&#x5f00;&#x516c;&#x53f8;&#xff0c;&#x6bcf;&#x6708;&#x6536;&#x5165;&#x5c11;&#x4e8e;2&#x4e07;&#x7f8e;&#x5143;&#xff0c;&#x90a3;&#x4e48;&#x4f60;&#x7684;&#x516c;&#x53f8;&#x6839;&#x672c;&#x4e0d;&#x662f;&#x516c;&#x53f8;&#xff0c;&#x800c;&#x662f;&#x4e00;&#x4efd;&#x4f60;&#x7684;&#x5de5;&#x4f5c;&#x3002;"/>
+<node CREATED="1758944719550" MODIFIED="1758944719550" TEXT="&#x65c5;&#x884c;&#x662f;&#x975e;&#x5e38;&#x68d2;&#x7684;&#x7ecf;&#x5386;&#xff0c;&#x4f46;&#x662f;&#x4f60;&#x4e0d;&#x80fd;&#x5bc4;&#x5e0c;&#x671b;&#x4e8e;&#x65c5;&#x884c;&#x4f1a;&#x8ba9;&#x4f60;&#x7684;&#x751f;&#x6d3b;&#x771f;&#x6b63;&#x53d1;&#x751f;&#x53d8;&#x9769;&#x3002;"/>
+<node CREATED="1758944743323" MODIFIED="1758944743323" TEXT="&#x7ec8;&#x8eab;&#x5b66;&#x4e60;&#x7684;&#x9996;&#x8981;&#x95ee;&#x9898;&#x662f;&#xff0c;&#x4f60;&#x4e00;&#x5b9a;&#x8981;&#x5c1d;&#x8bd5;&#x627e;&#x5230;&#x4e50;&#x8da3;&#xff0c;&#x4ee5;&#x53ca;&#x53ef;&#x6301;&#x7eed;&#x7684;&#x957f;&#x671f;&#x52a8;&#x529b;&#x3002;"/>
+<node CREATED="1758945151389" MODIFIED="1758945151389" TEXT="&#x5199;&#x4f5c;&#x8fc7;&#x7a0b;&#x5206;&#x4e3a;&#x4e24;&#x4e2a;&#x9636;&#x6bb5;&#xff1a;&#x53d1;&#x6563;&#x548c;&#x6536;&#x655b;&#x3002;&#x5728;&#x53d1;&#x6563;&#x9636;&#x6bb5;&#xff0c;&#x4f60;&#x81ea;&#x7531;&#x5730;&#x63a2;&#x7d22;&#x65b0;&#x60f3;&#x6cd5;&#xff1b;&#x5728;&#x6536;&#x655b;&#x9636;&#x6bb5;&#xff0c;&#x4f60;&#x53d8;&#x5f97;&#x4e13;&#x6ce8;&#xff0c;&#x5c06;&#x60f3;&#x6cd5;&#x5c3d;&#x91cf;&#x7b80;&#x5316;&#xff0c;&#x4ee5;&#x4fbf;&#x5c06;&#x5176;&#x53d1;&#x5e03;&#x3002;&#x6211;&#x6700;&#x559c;&#x6b22;&#x7684;&#x4e00;&#x53e5;&#x5199;&#x4f5c;&#x683c;&#x8a00;&#xff1a;&#x6536;&#x96c6;&#x70b9;&#xff0c;&#x7136;&#x540e;&#x8fde;&#x63a5;&#x70b9;&#x3002;"/>
+<node CREATED="1758945285185" MODIFIED="1758945285185" TEXT="&#x672a;&#x6765;&#x8981;&#x60f3;&#x53d6;&#x5f97;&#x6210;&#x529f;&#xff0c;&#x4f60;&#x5fc5;&#x987b;&#x61c2;&#x4e09;&#x79cd;&#x8bed;&#x8a00;&#xff1a;&#x6d41;&#x5229;&#x7684;&#x6bcd;&#x8bed;&#xff0c;&#x4e00;&#x95e8;&#x5916;&#x56fd;&#x8bed;&#xff0c;&#x4e00;&#x95e8;&#x7535;&#x8111;&#x8bed;&#x8a00;&#x3002;"/>
+<node CREATED="1758945306143" MODIFIED="1758945306143" TEXT="&#x519c;&#x4e1a;&#x793e;&#x4f1a;&#xff0c;&#x4eba;&#x4eec;&#x4e60;&#x60ef;&#x5411;&#x8fc7;&#x53bb;&#x770b;&#xff0c;&#x4f9d;&#x8d56;&#x8fc7;&#x53bb;&#x7684;&#x7ecf;&#x9a8c;&#xff1b;&#x5de5;&#x4e1a;&#x793e;&#x4f1a;&#xff0c;&#x4eba;&#x4eec;&#x66f4;&#x6ce8;&#x91cd;&#x73b0;&#x5728;&#xff1b;&#x4fe1;&#x606f;&#x793e;&#x4f1a;&#xff0c;&#x6211;&#x4eec;&#x5fc5;&#x987b;&#x5173;&#x6ce8;&#x5c06;&#x6765;&#x3002;"/>
+<node CREATED="1758946156352" MODIFIED="1758946156352" TEXT="&#x4e16;&#x754c;&#x4e0a;&#x6bcf;&#x4e2a;&#x7a0b;&#x5e8f;&#x5458;&#x4e00;&#x89c9;&#x9192;&#x6765;&#xff0c;&#x90fd;&#x4f1a;&#x6709;&quot;&#x6211;&#x5e94;&#x8be5;&#x5f00;&#x53d1;&#x4e00;&#x4e2a; Todo &#x6e05;&#x5355;&#x7a0b;&#x5e8f;&#x7684;&#x60f3;&#x6cd5;&quot;&#xff0c;&#x4eba;&#x4eec;&#x559c;&#x6b22;&#x5f00;&#x53d1;&#x751f;&#x4ea7;&#x529b;&#x5de5;&#x5177;&#x3002;&#x6240;&#x4ee5;&#xff0c;&#x4f60;&#x5e94;&#x8be5;&#x5c3d;&#x91cf;&#x907f;&#x514d;&#x5c06;&#x751f;&#x4ea7;&#x529b;&#x5de5;&#x5177;&#x4f5c;&#x4e3a;&#x521b;&#x4e1a;&#x9879;&#x76ee;&#xff0c;&#x90a3;&#x7c7b;&#x8f6f;&#x4ef6;&#x6839;&#x672c;&#x6ca1;&#x6709;&#x62a4;&#x57ce;&#x6cb3;&#x3002;"/>
+<node CREATED="1758946681112" MODIFIED="1758946681112" TEXT="&#x65c5;&#x884c;&#x4e0d;&#x662f;&#x4e3a;&#x4e86;&#x770b;&#x5230;&#x4e0d;&#x540c;&#x7684;&#x4e8b;&#x7269;&#xff0c;&#x800c;&#x662f;&#x4e3a;&#x4e86;&#x5b66;&#x4f1a;&#x4e0d;&#x540c;&#x5730;&#x770b;&#x5f85;&#x4e8b;&#x7269;&#x3002;"/>
+<node CREATED="1759223661611" MODIFIED="1759223661611" TEXT="&#x8001;&#x5e08;&#x4eec;&#x603b;&#x662f;&#x62b1;&#x6028;&#x5b66;&#x751f;&#x4e0d;&#x542c;&#x8bfe;&#xff0c;&#x4f46;&#x662f;&#x5f88;&#x5c11;&#x60f3;&#x4e00;&#x60f3;&#xff0c;&#x81ea;&#x5df1;&#x7684;&#x8bb2;&#x8bfe;&#x662f;&#x5426;&#x503c;&#x5f97;&#x4e00;&#x542c;&#x3002;"/>
+<node CREATED="1760095819607" MODIFIED="1760095819607" TEXT="&#x51fa;&#x8272;&#x7684;&#x5199;&#x4f5c;&#x8bfb;&#x8d77;&#x6765;&#x662f;&#x5982;&#x6b64;&#x81ea;&#x7136;&#xff0c;&#x8bfb;&#x8005;&#x5b8c;&#x5168;&#x610f;&#x8bc6;&#x4e0d;&#x5230;&#xff0c;&#x4f5c;&#x8005;&#x53cd;&#x590d;&#x4fee;&#x6539;&#x6240;&#x82b1;&#x8d39;&#x7684;&#x65f6;&#x95f4;&#x3002;&#x540c;&#x6837;&#x5730;&#xff0c;&#x51fa;&#x8272;&#x7684;&#x4ea7;&#x54c1;&#x7528;&#x8d77;&#x6765;&#x662f;&#x5982;&#x6b64;&#x7b80;&#x5355;&#xff0c;&#x7528;&#x6237;&#x5b8c;&#x5168;&#x610f;&#x8bc6;&#x4e0d;&#x5230;&#xff0c;&#x5f00;&#x53d1;&#x8005;&#x6240;&#x4ed8;&#x51fa;&#x7684;&#x8f9b;&#x52e4;&#x52b3;&#x52a8;&#x3002;"/>
+<node CREATED="1760097552703" MODIFIED="1760097552703" TEXT="Twitter&#x3001;Facebook&#x3001;Instagram &#x770b;&#x6210;&#x662f;&#x5f53;&#x4eca;&#x6700;&#x5927;&#x7684;&#x6e38;&#x620f;&#xff0c;30&#x4ebf;&#x4eba;&#x5728;&#x79ef;&#x6781;&#x73a9;&#x5b83;&#x4eec;&#x3002;"/>
+<node CREATED="1760098209592" MODIFIED="1760098209592" TEXT="&#x5199;&#x4f5c;&#x662f;&#x4f60;&#x5bf9;&#x81ea;&#x5df1;&#x601d;&#x60f3;&#x7684;&#x7814;&#x7a76;&#x548c;&#x5f00;&#x53d1;&#x3002;"/>
+<node CREATED="1760098268023" MODIFIED="1760098268023" TEXT="&#x6700;&#x5bb9;&#x6613;&#x4f7f;&#x7528;&#x7684;&#x7a0b;&#x5e8f;&#xff0c;&#x662f;&#x90a3;&#x4e9b;&#x5bf9;&#x7528;&#x6237;&#x7684;&#x65b0;&#x77e5;&#x8bc6;&#x8981;&#x6c42;&#x6700;&#x5c11;&#x7684;&#x7a0b;&#x5e8f;&#x3002;"/>
+<node CREATED="1760099075154" MODIFIED="1760099075154" TEXT="&#x4eba;&#x7c7b;&#x5b66;&#x4e60;&#x6548;&#x7387;&#x6700;&#x9ad8;&#x7684;&#x65b9;&#x5f0f;&#xff0c;&#x4e0d;&#x662f;&quot;&#x8bfb;&#x4e66; + &#x601d;&#x8003;&quot;&#xff0c;&#x800c;&#x662f;&quot;&#x89c2;&#x5bdf; + &#x6a21;&#x4eff;&quot;&#x3002;"/>
+<node CREATED="1760251125475" MODIFIED="1760251125475" TEXT="&#x4e00;&#x4e2a;&#x4eba;&#x7684;&#x601d;&#x60f3;&#x5c31;&#x50cf;&#x662f;&#x4e00;&#x5ea7;&#x51b0;&#x5c71;&#xff0c;&#x81ea;&#x5df1;&#x80fd;&#x610f;&#x8bc6;&#x5230;&#x7684;&#x53ea;&#x662f;&#x5f88;&#x5c0f;&#x4e00;&#x90e8;&#x5206;&#xff0c;&#x5176;&#x5b83;&#x5927;&#x90e8;&#x5206;&#x90fd;&#x57cb;&#x5728;&#x8111;&#x6d77;&#x6df1;&#x5904;&#xff0c;&#x53ea;&#x6709;&#x901a;&#x8fc7;&#x601d;&#x8003;&#x548c;&#x5199;&#x4f5c;&#xff0c;&#x624d;&#x80fd;&#x628a;&#x5b83;&#x4eec;&#x53d1;&#x6398;&#x51fa;&#x6765;&#x3002;"/>
+<node CREATED="1760253517353" MODIFIED="1760253517353" TEXT="&#x65e0;&#x6240;&#x754f;&#x60e7;&#xff08;fearless&#xff09;&#x4e0d;&#x662f;&#x6ca1;&#x6709;&#x6050;&#x60e7;&#xff1b;&#x800c;&#x662f;&#x4f60;&#x4f9d;&#x7136;&#x5fc3;&#x6000;&#x6050;&#x60e7;&#xff0c;&#x4f46;&#x65e0;&#x8bba;&#x5982;&#x4f55;&#x90fd;&#x51b3;&#x5b9a;&#x8981;&#x8df3;&#x8fdb;&#x53bb;&#x3002;"/>
 </node>
 <node CREATED="1743950006334" ID="ID_285171245" MODIFIED="1748867661114" POSITION="right" TEXT="IT">
 <node CREATED="1743950010753" ID="ID_1243324801" MODIFIED="1743950017190" TEXT="raft&#x7b97;&#x6cd5;">
-<node CREATED="1743950033997" LINK="https://thesecretlivesofdata.com/raft/" MODIFIED="1743950033997" TEXT="https://thesecretlivesofdata.com/raft/"/>
+<node CREATED="1743950033997" ID="ID_1322847910" LINK="https://thesecretlivesofdata.com/raft/" MODIFIED="1743950033997" TEXT="https://thesecretlivesofdata.com/raft/"/>
 </node>
 <node CREATED="1743950952723" ID="ID_1339273422" MODIFIED="1743950957987" TEXT="&#x624b;&#x5199;&#x4ee3;&#x7801;&#x8bc6;&#x522b;"/>
 <node CREATED="1743951045098" ID="ID_1003040706" MODIFIED="1743951071208" TEXT="kosmi-&#x5171;&#x4eab;&#x89c2;&#x770b;&#x89c6;&#x9891;"/>
@@ -381,7 +407,7 @@
 <node CREATED="1747552809626" ID="ID_1474676686" MODIFIED="1747552814841" TEXT="&#x5f00;&#x6e90;&#x4f5c;&#x8005;&#x7684;9&#x4e2a;&#x9636;&#x6bb5;">
 <node CREATED="1747552824620" LINK="https://nibblestew.blogspot.com/2020/11/the-nine-phases-of-open-source-project.html" MODIFIED="1747552824620" TEXT="https://nibblestew.blogspot.com/2020/11/the-nine-phases-of-open-source-project.html"/>
 </node>
-<node CREATED="1747553008864" ID="ID_1242594746" MODIFIED="1749369303218" TEXT="&#x4e66;&#x7c4d;">
+<node CREATED="1747553008864" ID="ID_1242594746" MODIFIED="1758880596926" TEXT="&#x4e66;&#x7c4d;">
 <node CREATED="1747553013845" ID="ID_356170238" MODIFIED="1747553018019" TEXT="&#x7f16;&#x7a0b;&#x4e4b;&#x9053;">
 <node CREATED="1747553018512" LINK="https://github.com/yikeke/tao-of-programming" MODIFIED="1747553018512" TEXT="https://github.com/yikeke/tao-of-programming"/>
 </node>
@@ -402,6 +428,7 @@
 </node>
 <node CREATED="1748092157780" ID="ID_1709586564" MODIFIED="1748092163228" TEXT="SRE&#x5b66;&#x6821;">
 <node CREATED="1748092163892" LINK="https://linkedin.github.io/school-of-sre/" MODIFIED="1748092163892" TEXT="https://linkedin.github.io/school-of-sre/"/>
+<node CREATED="1758880603516" LINK="https://github.com/upgundecha/howtheysre" MODIFIED="1758880603516" TEXT="https://github.com/upgundecha/howtheysre"/>
 </node>
 <node CREATED="1748092183001" ID="ID_1271385838" MODIFIED="1748092188908" TEXT="python&#x8d44;&#x6599;">
 <node CREATED="1748092190053" LINK="https://www.pythonkitchen.com/legally-free-python-books-list/" MODIFIED="1748092190053" TEXT="https://www.pythonkitchen.com/legally-free-python-books-list/"/>
@@ -453,6 +480,7 @@
 <node CREATED="1748865743729" ID="ID_340358430" MODIFIED="1748865752217" TEXT="py&#x6570;&#x636e;&#x7ed8;&#x5236;&#x5e93;">
 <node CREATED="1748865753060" LINK="https://github.com/hustcc/PyG2Plot" MODIFIED="1748865753060" TEXT="https://github.com/hustcc/PyG2Plot"/>
 </node>
+<node CREATED="1758880522392" LINK="https://github.com/leisurelicht/wtfpython-cn" MODIFIED="1758880522392" TEXT="https://github.com/leisurelicht/wtfpython-cn"/>
 </node>
 <node CREATED="1748067272974" FOLDED="true" ID="ID_1418780991" MODIFIED="1748182051215" TEXT="2020&#x5e74;&#x7f8e;&#x56fd;&#x7a0b;&#x5e8f;&#x5458;&#x85aa;&#x8d44;&#x62a5;&#x544a;">
 <node CREATED="1748067282033" LINK="https://www.levels.fyi/2020/" MODIFIED="1748067282033" TEXT="https://www.levels.fyi/2020/"/>
@@ -521,7 +549,7 @@
 <node CREATED="1747550738437" ID="ID_310299806" MODIFIED="1747550743989" TEXT="&#x7c89;&#x8272;&#x83e0;&#x841d;"/>
 <node CREATED="1747553703583" ID="ID_1845904678" MODIFIED="1747553712536" TEXT="&#x81ea;&#x6d47;&#x6c34;&#x571f;&#x58e4;"/>
 </node>
-<node CREATED="1744019261188" ID="ID_357975470" MODIFIED="1748184475039" POSITION="right" TEXT="&#x6570;&#x5b66;">
+<node CREATED="1744019261188" ID="ID_357975470" MODIFIED="1760098800795" POSITION="right" TEXT="&#x6570;&#x5b66;">
 <node CREATED="1744019632084" ID="ID_934303062" MODIFIED="1744019643090" TEXT="arctan&#x51fd;&#x6570;&#x7684;&#x5e94;&#x7528;">
 <node CREATED="1744019643925" LINK="https://mp.weixin.qq.com/s/ig_FTMp6XbbSE7q-XR70fA" MODIFIED="1744019643925" TEXT="https://mp.weixin.qq.com/s/ig_FTMp6XbbSE7q-XR70fA"/>
 </node>
@@ -567,8 +595,18 @@
 <node CREATED="1749374650153" ID="ID_1886065160" MODIFIED="1749374665446" TEXT="&#x65c5;&#x884c;&#x80cc;&#x5305;&#x6700;&#x77ed;&#x8def;&#x5f84;&#x95ee;&#x9898;">
 <node CREATED="1749374666201" LINK="https://baike.baidu.com/item/%E6%97%85%E8%A1%8C%E5%95%86%E9%97%AE%E9%A2%98/7737042" MODIFIED="1749374666201" TEXT="https://baike.baidu.com/item/%E6%97%85%E8%A1%8C%E5%95%86%E9%97%AE%E9%A2%98/7737042"/>
 </node>
+<node CREATED="1758942513483" ID="ID_1876179163" MODIFIED="1758942519491" TEXT="&#x6c99;&#x53d1;&#x8fc7;&#x5f2f;&#x95ee;&#x9898;"/>
+<node CREATED="1759223226386" ID="ID_1384455885" MODIFIED="1759223236997" TEXT="&#x8499;&#x7279;&#x5361;&#x6d1b;&#x7b97;&#x6cd5;">
+<node CREATED="1759223238133" LINK="https://ggcarvalho.dev/posts/montecarlo/" MODIFIED="1759223238133" TEXT="https://ggcarvalho.dev/posts/montecarlo/"/>
 </node>
-<node CREATED="1744258349192" ID="ID_830983666" MODIFIED="1748181061132" POSITION="right" TEXT="&#x53d1;&#x73b0;">
+<node CREATED="1760098056503" ID="ID_939808303" MODIFIED="1760098058567" TEXT="&#x5fae;&#x79ef;&#x5206;">
+<node CREATED="1760098059107" LINK="https://people.math.wisc.edu/~hkeisler/calc.html" MODIFIED="1760098059107" TEXT="https://people.math.wisc.edu/~hkeisler/calc.html"/>
+</node>
+<node CREATED="1760098800796" ID="ID_274141855" MODIFIED="1760098805268" TEXT="&#x65af;&#x5766;&#x798f;&#x8ba1;&#x7b97;&#x673a;&#x8bfe;&#x7a0b;">
+<node CREATED="1760098806087" LINK="https://docs.google.com/spreadsheets/d/1zfw8nPvJeewxcFUBpKUKmAVE8PjnJI7H0CKimdQXxr0/htmlview" MODIFIED="1760098806087" TEXT="https://docs.google.com/spreadsheets/d/1zfw8nPvJeewxcFUBpKUKmAVE8PjnJI7H0CKimdQXxr0/htmlview"/>
+</node>
+</node>
+<node CREATED="1744258349192" FOLDED="true" ID="ID_830983666" MODIFIED="1760097790067" POSITION="right" TEXT="&#x53d1;&#x73b0;">
 <node CREATED="1744258353735" ID="ID_103594059" MODIFIED="1744258353735" TEXT="&#x59c6;&#x6f58;&#x5df4;&#x73b0;&#x8c61;"/>
 <node CREATED="1748091862311" ID="ID_71459898" MODIFIED="1748091900994" TEXT="&#x81ea;&#x7136;&#x6742;&#x5fd7;2020&#x5e74;&#x5341;&#x5927;&#x79d1;&#x5b66;&#x53d1;&#x73b0;">
 <node CREATED="1748091880809" LINK="https://mp.weixin.qq.com/s/CVzJjOq87FTYjwRSno04yQ" MODIFIED="1748091880809" TEXT="https://mp.weixin.qq.com/s/CVzJjOq87FTYjwRSno04yQ"/>
@@ -576,6 +614,8 @@
 <node CREATED="1748181067496" ID="ID_1620929204" MODIFIED="1748181073109" TEXT="&#x5317;&#x6781;&#x79d1;&#x8003;">
 <node CREATED="1748181073852" LINK="https://mp.weixin.qq.com/s/tPyLof_sz2wMlNT0BZR0Lw" MODIFIED="1748181073852" TEXT="https://mp.weixin.qq.com/s/tPyLof_sz2wMlNT0BZR0Lw"/>
 </node>
+<node CREATED="1760097791191" MODIFIED="1760097791191" TEXT="&#x77b3;&#x5b54;&#x5927;&#x5c0f;&#x4e0e;&#x667a;&#x529b;&#x76f8;&#x5173;&#x3002;&#x77b3;&#x5b54;&#x5927;&#x7684;&#x4eba;&#xff0c;&#x8ba4;&#x77e5;&#x80fd;&#x529b;&#x8f83;&#x9ad8;&#x3002;"/>
+<node CREATED="1760098446814" MODIFIED="1760098446814" TEXT="&#x7ed3;&#x679c;&#x53d1;&#x73b0;&#xff0c;&#x8d8a;&#x4e0d;&#x5047;&#x601d;&#x7d22;&#x7684;&#x4eba;&#xff0c;&#x8d8a;&#x5bb9;&#x6613;&#x7f5a;&#x4e2d;&#x70b9;&#x7403;&#xff1b;&#x8111;&#x7535;&#x6ce2;&#x6d3b;&#x52a8;&#x8d8a;&#x5267;&#x70c8;&#x7684;&#x4eba;&#xff0c;&#x7f5a;&#x4e2d;&#x53ef;&#x80fd;&#x6027;&#x8d8a;&#x4f4e;&#x3002;"/>
 </node>
 <node CREATED="1746152155553" ID="ID_1983534873" MODIFIED="1748180999139" POSITION="right" TEXT="&#x73af;&#x5883;">
 <node CREATED="1746152159068" ID="ID_1695257904" MODIFIED="1746152166577" TEXT="&#x5851;&#x6599;&#x5783;&#x573e;&#x661f;&#x7403;"/>
@@ -606,6 +646,8 @@
 <node CREATED="1748672876542" LINK="https://zh.wikipedia.org/zh-cn/%E6%9E%97%E8%BF%AA%E6%95%88%E5%BA%94" MODIFIED="1748672876542" TEXT="https://zh.wikipedia.org/zh-cn/%E6%9E%97%E8%BF%AA%E6%95%88%E5%BA%94"/>
 </node>
 <node CREATED="1748867853704" MODIFIED="1748867853704" TEXT="&#x52c3;&#x5170;&#x591a;&#x91cc;&#x5c3c;&#x5b9a;&#x5f8b;&#xff0c;&#x53c8;&#x79f0;&#x8c23;&#x8a00;&#x4e0d;&#x5bf9;&#x79f0;&#x539f;&#x7406;&#xff0c;&#x5b83;&#x6307;&#x51fa;&#x4e86;&#x6279;&#x9a73;&#x7f51;&#x7edc;&#x8c23;&#x8a00;&#x7684;&#x96be;&#x5ea6;&#xff1a;&quot;&#x53cd;&#x9a73;&#x8c23;&#x8a00;&#x6240;&#x9700;&#x7684;&#x80fd;&#x91cf;&#x6bd4;&#x4ea7;&#x751f;&#x8c23;&#x8a00;&#x8981;&#x9ad8;&#x4e00;&#x4e2a;&#x6570;&#x91cf;&#x7ea7;&#x3002;&quot;"/>
+<node CREATED="1758944771906" MODIFIED="1758944771906" TEXT="&#x773c;&#x955c;&#x86c7;&#x6548;&#x5e94;&#xff08;Cobra effect&#xff09;&#x6307;&#x7684;&#x662f;&#x89e3;&#x51b3;&#x67d0;&#x4e2a;&#x95ee;&#x9898;&#x7684;&#x65b9;&#x6848;&#xff0c;&#x53cd;&#x800c;&#x4f7f;&#x5f97;&#x8be5;&#x95ee;&#x9898;&#x6076;&#x5316;&#x3002;"/>
+<node CREATED="1760251911211" MODIFIED="1760251911211" TEXT="&#x9891;&#x7387;&#x9519;&#x89c9;&#xff08;Frequency illusion&#xff09;&#x662f;&#x4e00;&#x79cd;&#x8ba4;&#x77e5;&#x504f;&#x5dee;&#xff0c;&#x6307;&#x7684;&#x662f;&#x7b2c;&#x4e00;&#x6b21;&#x6ce8;&#x610f;&#x5230;&#x67d0;&#x4e8b;&#x540e;&#xff0c;&#x5f80;&#x5f80;&#x4f1a;&#x66f4;&#x9891;&#x7e41;&#x5730;&#x6ce8;&#x610f;&#x5230;&#x5b83;&#xff0c;&#x5bfc;&#x81f4;&#x8ba4;&#x4e3a;&#x6b64;&#x4e8b;&#x662f;&#x9ad8;&#x9891;&#x73b0;&#x8c61;&#x3002;&#x7b80;&#x5355;&#x8bf4;&#xff0c;&#x9891;&#x7387;&#x9519;&#x89c9;&#x5c31;&#x662f;&quot;&#x4f60;&#x521a;&#x521a;&#x53d1;&#x73b0;&#x4e00;&#x4e2a;&#x6982;&#x5ff5;&#x6216;&#x4e8b;&#x7269;&#xff0c;&#x7136;&#x540e;&#x7a81;&#x7136;&#x53d1;&#x73b0;&#x5b83;&#x4f3c;&#x4e4e;&#x65e0;&#x5904;&#x4e0d;&#x5728;&quot;&#x3002;"/>
 </node>
 <node CREATED="1747550838745" ID="ID_385410776" MODIFIED="1748869355531" POSITION="left" TEXT="&#x81ea;&#x7136;">
 <node CREATED="1747550827461" ID="ID_732283871" MODIFIED="1747550827461" TEXT="&#x9a6c;&#x8fbe;&#x52a0;&#x65af;&#x52a0;&#x5c9b;&#x53d1;&#x73b0;&#x4e86;&#x4e00;&#x79cd;&#x6d88;&#x5931;&#x4e86;106&#x5e74;&#x7684;&#x53d8;&#x8272;&#x9f99;"/>
@@ -631,9 +673,10 @@
 </node>
 <node CREATED="1748869175240" ID="ID_981277285" MODIFIED="1748869193993" TEXT="&#x4eba;&#x5de5;&#x9e1f;&#x5599;"/>
 </node>
-<node CREATED="1749359894532" ID="ID_829483235" MODIFIED="1749359898210" POSITION="left" TEXT="&#x533b;&#x5b66;">
+<node CREATED="1749359894532" ID="ID_829483235" MODIFIED="1758945925056" POSITION="left" TEXT="&#x533b;&#x5b66;">
 <node CREATED="1749359898856" ID="ID_786791407" MODIFIED="1749359901629" TEXT="&#x8111;&#x673a;&#x63a5;&#x53e3;"/>
 <node CREATED="1749359902274" ID="ID_1035163506" MODIFIED="1749359915835" TEXT="&#x65e0;&#x8840;&#x578b;&#x8840;&#x6db2;"/>
+<node CREATED="1758945925958" ID="ID_637518804" MODIFIED="1758945933653" TEXT="&#x53d8;&#x8272;&#x7f1d;&#x5408;&#x7ebf;"/>
 </node>
 </node>
 </map>
