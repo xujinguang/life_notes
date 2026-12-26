@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="920" viewBox="0 0 960 920" font-family="PingFang SC, Hiragino Sans GB, Microsoft YaHei, sans-serif">
+  <rect width="960" height="920" fill="#f8fafc"/>
+  <text x="480" y="34" fill="#111827" font-size="18" text-anchor="middle" font-weight="600">四条关键关系</text>
+  <rect x="20" y="52" width="450" height="410" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.2"/>
+  <path d="M20 88 H470" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="245.0" y="76" fill="#111827" font-size="13" text-anchor="middle" font-weight="600">1. 职业 ⊃ 专属知识 + 技能</text>
+  <rect x="55" y="120" width="380" height="250" rx="10" fill="#fff7ed" stroke="#fdba74" stroke-width="1.6"/>
+  <text x="245" y="152" fill="#9a3412" font-size="16" text-anchor="middle" font-weight="600">职业</text>
+  <text x="245" y="174" fill="#b45309" font-size="12" text-anchor="middle">被授权、被要求掌握的一整套东西</text>
+  <rect x="90.0" y="211.0" width="150" height="58" rx="6" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.4"/>
+  <text x="165" y="234" fill="#0c4a6e" font-size="14" text-anchor="middle" font-weight="600">知识</text>
+  <text x="165" y="254" fill="#64748b" font-size="12" text-anchor="middle">信息、理论、事实</text>
+  <rect x="250.0" y="211.0" width="150" height="58" rx="6" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.4"/>
+  <text x="325" y="234" fill="#0c4a6e" font-size="14" text-anchor="middle" font-weight="600">技能</text>
+  <text x="325" y="254" fill="#64748b" font-size="12" text-anchor="middle">可标准化动作</text>
+  <text x="245" y="310" fill="#dc2626" font-size="13" text-anchor="middle" font-weight="600">打包在一起</text>
+  <text x="245" y="400" fill="#64748b" font-size="12" text-anchor="middle">“当医生”“当程序员”= 拿到这个包</text>
+  <rect x="490" y="52" width="450" height="410" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.2"/>
+  <path d="M490 88 H940" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="715.0" y="76" fill="#111827" font-size="13" text-anchor="middle" font-weight="600">2. 岗位隶属于职业（一对多）</text>
+  <rect x="615.0" y="114.0" width="200" height="52" rx="6" fill="#fffbeb" stroke="#f59e0b" stroke-width="1.4"/>
+  <text x="715" y="145" fill="#78350f" font-size="14" text-anchor="middle" font-weight="600">职业：程序员</text>
+  <path d="M715 166 V196 M565 196 H865 M565 196 V216 M715 196 V216 M865 196 V216" stroke="#f59e0b" stroke-width="1.5" fill="none"/>
+  <rect x="501.0" y="226.0" width="128" height="48" rx="6" fill="#fffbeb" stroke="#fde68a" stroke-width="1.4"/>
+  <text x="565" y="255" fill="#78350f" font-size="14" text-anchor="middle" font-weight="600">后端岗</text>
+  <rect x="651.0" y="226.0" width="128" height="48" rx="6" fill="#fffbeb" stroke="#fde68a" stroke-width="1.4"/>
+  <text x="715" y="255" fill="#78350f" font-size="14" text-anchor="middle" font-weight="600">算法岗</text>
+  <rect x="801.0" y="226.0" width="128" height="48" rx="6" fill="#fffbeb" stroke="#fde68a" stroke-width="1.4"/>
+  <text x="865" y="255" fill="#78350f" font-size="14" text-anchor="middle" font-weight="600">平台岗</text>
+  <text x="715" y="330" fill="#b45309" font-size="13" text-anchor="middle" font-weight="600">岗位没了，职业还在</text>
+  <text x="715" y="400" fill="#64748b" font-size="12" text-anchor="middle">同一职业下面可以挂很多种岗位</text>
+  <rect x="20" y="482" width="450" height="410" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.2"/>
+  <path d="M20 518 H470" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="245.0" y="506" fill="#111827" font-size="13" text-anchor="middle" font-weight="600">3. 同一人、同一职业，多个角色</text>
+  <rect x="140.0" y="542.0" width="210" height="56" rx="6" fill="#ecfeff" stroke="#22d3ee" stroke-width="1.4"/>
+  <text x="245" y="575" fill="#0e7490" font-size="14" text-anchor="middle" font-weight="600">同一个人：程序员</text>
+  <path d="M245 598 V628 M95 628 H395 M95 628 V648 M245 628 V648 M395 628 V648" stroke="#22d3ee" stroke-width="1.5" fill="none"/>
+  <rect x="25.0" y="664.0" width="140" height="52" rx="6" fill="#ecfeff" stroke="#a5f3fc" stroke-width="1.4"/>
+  <text x="95" y="695" fill="#0e7490" font-size="14" text-anchor="middle" font-weight="600">方案设计者</text>
+  <rect x="175.0" y="664.0" width="140" height="52" rx="6" fill="#ecfeff" stroke="#a5f3fc" stroke-width="1.4"/>
+  <text x="245" y="695" fill="#0e7490" font-size="14" text-anchor="middle" font-weight="600">面试官</text>
+  <rect x="325.0" y="664.0" width="140" height="52" rx="6" fill="#ecfeff" stroke="#a5f3fc" stroke-width="1.4"/>
+  <text x="395" y="695" fill="#0e7490" font-size="14" text-anchor="middle" font-weight="600">新人带路人</text>
+  <text x="245" y="770" fill="#0e7490" font-size="13" text-anchor="middle" font-weight="600">角色随场景切换，不改职业身份</text>
+  <text x="245" y="850" fill="#64748b" font-size="12" text-anchor="middle">一天之内可以演好几出</text>
+  <rect x="490" y="482" width="450" height="410" rx="10" fill="#ffffff" stroke="#e5e7eb" stroke-width="1.2"/>
+  <path d="M490 518 H940" stroke="#e5e7eb" stroke-width="1"/>
+  <text x="715.0" y="506" fill="#111827" font-size="13" text-anchor="middle" font-weight="600">4. 能力是唯一的枢纽</text>
+  <rect x="555.0" y="556.0" width="130" height="48" rx="6" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.4"/>
+  <text x="620" y="585" fill="#0c4a6e" font-size="14" text-anchor="middle" font-weight="600">知识</text>
+  <rect x="745.0" y="556.0" width="130" height="48" rx="6" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="1.4"/>
+  <text x="810" y="585" fill="#0c4a6e" font-size="14" text-anchor="middle" font-weight="600">技能</text>
+  <path d="M620 604 L715 648 M810 604 L715 648" stroke="#94a3b8" stroke-width="1.5" fill="none"/>
+  <rect x="635.0" y="662.0" width="160" height="56" rx="6" fill="#dcfce7" stroke="#22c55e" stroke-width="1.4"/>
+  <text x="715" y="684" fill="#166534" font-size="14" text-anchor="middle" font-weight="600">能力</text>
+  <text x="715" y="704" fill="#64748b" font-size="12" text-anchor="middle">判断、取舍、担责</text>
+  <path d="M715 718 V738 M575 738 H855 M575 738 V758 M715 738 V758 M855 738 V758" stroke="#f59e0b" stroke-width="1.5" fill="none"/>
+  <rect x="520.0" y="768.0" width="110" height="44" rx="6" fill="#fffbeb" stroke="#fde68a" stroke-width="1.4"/>
+  <text x="575" y="795" fill="#78350f" font-size="14" text-anchor="middle" font-weight="600">岗位</text>
+  <rect x="660.0" y="768.0" width="110" height="44" rx="6" fill="#fffbeb" stroke="#fde68a" stroke-width="1.4"/>
+  <text x="715" y="795" fill="#78350f" font-size="14" text-anchor="middle" font-weight="600">职业</text>
+  <rect x="800.0" y="768.0" width="110" height="44" rx="6" fill="#fffbeb" stroke="#fde68a" stroke-width="1.4"/>
+  <text x="855" y="795" fill="#78350f" font-size="14" text-anchor="middle" font-weight="600">角色</text>
+  <text x="715" y="850" fill="#166534" font-size="13" text-anchor="middle" font-weight="600">原料进能力，位置才有价值</text>
+</svg>
